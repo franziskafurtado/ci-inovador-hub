@@ -18,3 +18,5 @@ table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:9px clam
 body:not(.dark) .day-heading,body:not(.dark) .date{background:#dcece3;color:#365848}
 body:not(.dark) .event-card{border-left-color:#9986af}
 .panel,.course-sheet,.card{box-shadow:1px 3px 0 var(--line)}
+
+.study-link{display:inline-block;margin-top:14px}.study-section{margin:18px 0}.study-section h2{margin-top:0}
