@@ -1593,7 +1593,7 @@ window.CI_DATA = {
   ],
   "disc": [
     {
-      "name": "Linguagens de Programação de Hardware",
+      "name": "Introdução à Linguagem de Descrição de Hardware",
       "prof": "Fernanda Lima Kastensmidt",
       "track": "Digitais",
       "links": [
@@ -1605,7 +1605,9 @@ window.CI_DATA = {
           "title": "Pasta de materiais",
           "url": "https://drive.google.com/drive/u/0/folders/1NwkSiR7oMzSU9VBWFnJUMAS20FvwoeDN"
         }
-      ]
+      ],
+      "code": "DELCPG011",
+      "hours": 30
     },
     {
       "name": "Lógica Digital",
@@ -1616,7 +1618,9 @@ window.CI_DATA = {
           "title": "Moodle UFSM — Lógica Digital",
           "url": "https://ead06.proj.ufsm.br/course/view.php?id=101269"
         }
-      ]
+      ],
+      "code": "DELCPG010",
+      "hours": 60
     },
     {
       "name": "Projeto Físico",
@@ -1627,10 +1631,12 @@ window.CI_DATA = {
           "title": "Moodle UFSM — Projeto Físico",
           "url": "https://ead06.proj.ufsm.br/course/view.php?id=101299"
         }
-      ]
+      ],
+      "code": "DELCPG015",
+      "hours": 60
     },
     {
-      "name": "Arquitetura de ASICs e FPGAs",
+      "name": "Arquitetura ASIC e FPGA",
       "prof": "Alexandre Coelho",
       "track": "Digitais",
       "links": [
@@ -1646,10 +1652,12 @@ window.CI_DATA = {
           "title": "Pasta de materiais",
           "url": "https://drive.google.com/drive/folders/1beTQWOdSKnwl1rsezXFlU8k6ybYP01Bk"
         }
-      ]
+      ],
+      "code": "DELCPG012",
+      "hours": 45
     },
     {
-      "name": "Arquitetura e Organização de Computadores",
+      "name": "Arquitetura e Organização de Sistemas Digitais",
       "prof": "Antonio Carlos Beck",
       "track": "Digitais",
       "links": [
@@ -1665,10 +1673,12 @@ window.CI_DATA = {
           "title": "Pasta de materiais",
           "url": "https://drive.google.com/drive/folders/1RlzNEyLJHcBDogw1HyI4Pm1EYSKtkOLo?usp=sharing"
         }
-      ]
+      ],
+      "code": "DELCPG013",
+      "hours": 105
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "prof": "Joseana",
       "track": "Digitais",
       "links": [
@@ -1680,13 +1690,17 @@ window.CI_DATA = {
           "title": "Controle de presença",
           "url": "https://docs.google.com/spreadsheets/d/1l0r63ewI7x9349MtGvBTKu0NEVbhCfiICe90sarYCmM/edit?gid=0#gid=0"
         }
-      ]
+      ],
+      "code": "DELCPG033",
+      "hours": 30
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "prof": "A confirmar",
       "track": "Digitais",
-      "links": []
+      "links": [],
+      "code": "DELCPG016",
+      "hours": 30
     },
     {
       "name": "Empreendedorismo, inovação e ecossistema",
@@ -1698,7 +1712,8 @@ window.CI_DATA = {
           "title": "Moodle UFSM",
           "url": "https://ead06.proj.ufsm.br/course/view.php?id=101275"
         }
-      ]
+      ],
+      "hours": 15
     },
     {
       "name": "Planejamento financeiro e captação de recursos",
@@ -1710,7 +1725,8 @@ window.CI_DATA = {
           "title": "Moodle UFSM",
           "url": "https://ead06.proj.ufsm.br/course/view.php?id=101276"
         }
-      ]
+      ],
+      "hours": 30
     },
     {
       "name": "Proposta de valor",
@@ -1722,7 +1738,8 @@ window.CI_DATA = {
           "title": "Moodle UFSM",
           "url": "https://ead06.proj.ufsm.br/course/view.php?id=101277"
         }
-      ]
+      ],
+      "hours": 30
     },
     {
       "name": "Mercado de semicondutores",
@@ -1734,7 +1751,8 @@ window.CI_DATA = {
           "title": "Moodle UFSM",
           "url": "https://ead06.proj.ufsm.br/course/view.php?id=101278"
         }
-      ]
+      ],
+      "hours": 15
     },
     {
       "name": "Novos negócios em semicondutores",
@@ -1746,13 +1764,47 @@ window.CI_DATA = {
           "title": "Moodle UFSM",
           "url": "https://ead06.proj.ufsm.br/course/view.php?id=101279"
         }
-      ]
+      ],
+      "hours": 15
     },
     {
       "name": "Criando um novo negócio",
       "prof": "Marcelo",
       "track": "Gestão",
       "code": "DELCPG032",
+      "links": [],
+      "hours": 15
+    },
+    {
+      "name": "Verificação Formal e Funcional",
+      "code": "DELCPG014",
+      "hours": 120,
+      "track": "Digitais",
+      "prof": "A confirmar",
+      "links": []
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "code": "DELCPG009",
+      "hours": 60,
+      "track": "Geral",
+      "prof": "A confirmar",
+      "links": []
+    },
+    {
+      "name": "Seminários e Avaliações",
+      "code": "DELCPG008",
+      "hours": 60,
+      "track": "Geral",
+      "prof": "A confirmar",
+      "links": []
+    },
+    {
+      "name": "Elaboração de Monografia",
+      "code": "EDM000",
+      "hours": 0,
+      "track": "Geral",
+      "prof": "A confirmar",
       "links": []
     }
   ],
