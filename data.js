@@ -1611,13 +1611,23 @@ window.CI_DATA = {
       "name": "Lógica Digital",
       "prof": "Lucas",
       "track": "Digitais",
-      "links": []
+      "links": [
+        {
+          "title": "Moodle UFSM — Lógica Digital",
+          "url": "https://ead06.proj.ufsm.br/course/view.php?id=101269"
+        }
+      ]
     },
     {
       "name": "Projeto Físico",
       "prof": "Leonardo",
       "track": "Digitais",
-      "links": []
+      "links": [
+        {
+          "title": "Moodle UFSM — Projeto Físico",
+          "url": "https://ead06.proj.ufsm.br/course/view.php?id=101299"
+        }
+      ]
     },
     {
       "name": "Arquitetura de ASICs e FPGAs",
