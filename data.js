@@ -1600,6 +1600,10 @@ window.CI_DATA = {
         {
           "title": "DenseChip — Verilog",
           "url": "https://densechip.com/"
+        },
+        {
+          "title": "Pasta de materiais",
+          "url": "https://drive.google.com/drive/u/0/folders/1NwkSiR7oMzSU9VBWFnJUMAS20FvwoeDN"
         }
       ]
     },
@@ -1627,6 +1631,10 @@ window.CI_DATA = {
         {
           "title": "Qflow — bibliotecas",
           "url": "https://github.com/RTimothyEdwards/qflow/tree/master/tech"
+        },
+        {
+          "title": "Pasta de materiais",
+          "url": "https://drive.google.com/drive/folders/1beTQWOdSKnwl1rsezXFlU8k6ybYP01Bk"
         }
       ]
     },
@@ -1642,6 +1650,10 @@ window.CI_DATA = {
         {
           "title": "PUCRS — materiais e testes MIPS",
           "url": "https://www.inf.pucrs.br/~calazans/orgcomp_mat.html"
+        },
+        {
+          "title": "Pasta de materiais",
+          "url": "https://drive.google.com/drive/folders/1RlzNEyLJHcBDogw1HyI4Pm1EYSKtkOLo?usp=sharing"
         }
       ]
     },
@@ -1649,7 +1661,16 @@ window.CI_DATA = {
       "name": "Verificação Formal e Funcional",
       "prof": "Joseana",
       "track": "Digitais",
-      "links": []
+      "links": [
+        {
+          "title": "Pasta geral",
+          "url": "https://drive.google.com/drive/folders/17Rd5AviYipzo2qtsQF6fQHPzIouojq14"
+        },
+        {
+          "title": "Controle de presença",
+          "url": "https://docs.google.com/spreadsheets/d/1l0r63ewI7x9349MtGvBTKu0NEVbhCfiICe90sarYCmM/edit?gid=0#gid=0"
+        }
+      ]
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
@@ -2017,6 +2038,22 @@ window.CI_DATA = {
     {
       "title": "Socrative — questionários de Góes",
       "url": "https://b.socrative.com/student-v2/wait"
+    },
+    {
+      "title": "Aulas Digitais — Meet",
+      "url": "https://meet.google.com/meet/etn-kmms-coz"
+    },
+    {
+      "title": "Aulas Gestão — Meet",
+      "url": "https://meet.google.com/meet/efz-zrky-fac"
+    },
+    {
+      "title": "Primeira reunião — gravação",
+      "url": "https://drive.google.com/file/d/1tLag96k-4N7KPDL3z-kD6S_X_g3pvunu/view?usp=drive_link"
+    },
+    {
+      "title": "WhatsApp — todos os polos / Digitais",
+      "url": "https://chat.whatsapp.com/FzVbbeS2u4ZKOITSeDF27S?s=cl&p=i&mlu=4&ilr=4&iam=2"
     }
   ],
   "resources": [
@@ -2049,6 +2086,12 @@ window.CI_DATA = {
     {
       "title": "TSMC DNA Internship 2027 — inscrição anunciada até 28/02/2027",
       "url": "https://lnkd.in/eqkJTCuQ"
+    }
+  ],
+  "gestao": [
+    {
+      "title": "Material do professor João",
+      "url": "https://drive.google.com/drive/folders/1fv9fa_XbqVLe7_4WhB2m2XRyCwf61thU?usp=drive_link"
     }
   ]
 };
