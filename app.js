@@ -28,9 +28,8 @@ function calendar(target = view){
  const first=weekStart(minDate),last=weekStart(maxDate),weeks=[];
  for(let d=new Date(first);d<=last;d=addDays(d,7))weeks.push(iso(d));
  let selected=iso(weekStart(now()));
- if(!weeks.includes(selected))selected=weeks.find(w=>w>=selected)||weeks[0];
- target.innerHTML=(target === view ? title('Calendário de aulas','Quadro semanal · eventos da agenda compartilhada pelos estudantes · horário de Brasília') : '<h2>Calendário de aulas</h2><p class="muted">Horário de Brasília</p>')+
- `<div class="calendar-summary panel"><div><strong>Como ler o quadro</strong><p class="muted">Cada coluna representa um dia útil, de segunda a sexta-feira. Os cartões mostram a disciplina e o horário registrado na agenda.</p></div><div class="calendar-legend"><span><i class="legend-dot"></i>Aula ou atividade</span><span><i class="legend-dot special"></i>Feriado ou recesso</span></div></div>`+
+ if(!weeks.includes(selected))selected=weeks.find(w=>w>=selected)||weeks.at(-1);
+ target.innerHTML=(target === view ? title('Calendário de aulas','Quadro semanal · Trilha Sistemas Digitais · horário de Brasília') : '<h2>Calendário de aulas</h2><p class="muted">Horário de Brasília</p>')+
  `<div class="calendar-toolbar"><div class="week-navigation"><button type="button" id="prevWeek" aria-label="Semana anterior">←</button><select id="weekSelect" aria-label="Selecionar semana">${weeks.map(w=>{const a=dateObj(w),b=addDays(a,4);return `<option value="${w}">Semana ${shortDate(a)} – ${shortDate(b)} · ${a.getUTCFullYear()}</option>`}).join('')}</select><button type="button" id="nextWeek" aria-label="Próxima semana">→</button><button type="button" id="thisWeek" class="today-button">Semana atual</button></div><input type="search" id="calendarSearch" placeholder="Filtrar disciplina ou evento" aria-label="Filtrar disciplina ou evento"></div>`+
  `<div class="week-caption" id="weekCaption"></div><div class="calendar-periods" id="calendarPeriods"></div><div class="week-board-wrap"><div class="week-board" id="weekBoard"></div></div><p class="muted calendar-footnote">“Sem evento registrado” significa que não há compromisso listado na agenda para aquele dia; não confirma ausência de aula. Consulte os canais oficiais em caso de dúvida.</p>`;
  const select=document.getElementById('weekSelect'),search=document.getElementById('calendarSearch');
@@ -53,7 +52,7 @@ function calendar(target = view){
   document.getElementById('weekBoard').innerHTML=weekdayNames.map((name,i)=>{
    const day=addDays(start,i),dayISO=iso(day),dayEvents=matching.filter(ev=>ev.start.slice(0,10)===dayISO&&!(ev.allDay&&ev.end.slice(0,10)>iso(addDays(day,1))));
    count+=dayEvents.length;
-   const cards=dayEvents.map(ev=>{const special=isSpecial(ev);const time=ev.allDay?'Dia inteiro':`${ev.start.slice(11,16)}–${ev.end.slice(11,16)}`;return `<article class="event-card${special?' special':''}"><span class="event-time">${e(time)}</span><strong>${e(ev.name)}</strong>${special?'<span class="event-kind">Feriado / sem aula</span>':''}</article>`}).join('');
+   const cards=dayEvents.map(ev=>{const special=isSpecial(ev);const time=ev.allDay?'Dia inteiro':`${ev.start.slice(11,16)}–${ev.end <= ev.start ? 'término a confirmar' : ev.end.slice(11,16)}`;return `<article class="event-card${special?' special':''}"><span class="event-time">${e(time)}</span><strong>${e(ev.name)}</strong>${ev.mode ? `<span class="class-mode ${ev.mode === 'Prática' ? 'practice' : 'theory'}">${e(ev.mode)}</span>` : ''}${special?'<span class="event-kind">Feriado / sem aula</span>':''}</article>`}).join('');
    return `<section class="week-day"><div class="day-heading"><span>${name}</span><strong>${String(day.getUTCDate()).padStart(2,'0')}</strong><small>${new Intl.DateTimeFormat('pt-BR',{month:'short',timeZone:'UTC'}).format(day).replace('.','')}</small></div><div class="day-events">${cards||'<p class="day-empty">Sem evento registrado</p>'}</div></section>`;
   }).join('');
   const periodCount=periods.length;
@@ -87,3 +86,20 @@ function study(code) {
 function management(){view.innerHTML=title('Plano de Gestão','Plano compartilhado separadamente da agenda; pode haver alterações.')+panels([...(D.gestao||[]),...(P.gestao||[])])+`<div class="filters"><input id="gq" placeholder="Pesquisar conteúdo, professor ou data" aria-label="Pesquisar plano"></div><div class="panel" id="gp"></div>`;let q=document.getElementById('gq');function render(){document.getElementById('gp').innerHTML=D.plan.filter(a=>norm(a.join(' ')+' '+date(a[0])).includes(norm(q.value))).map(a=>`<div class="item"><div class="date">${date(a[0])}</div><div><strong>${e(a[3])}</strong><p class="muted">${e(a[1])} · ${a[2]?'DELCPG'+e(a[2])+' · ':''}${e(a[4])}</p><p>${e(a[5])}</p></div></div>`).join('')}q.oninput=render;render()}
 function render(){let page=location.hash.slice(1)||'inicio';document.querySelectorAll('nav a').forEach(a=>{let active=a.hash==='#'+page;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});if(page.startsWith('estudo/')){study(page.slice(7));return}switch(page){case'acessos':view.innerHTML=title('Acessos rápidos','Canais acadêmicos e plataformas.')+panels([...D.access,...(P.access||[])]);break;case'disciplinas':disciplines();break;case'calendario':calendar();break;case'avaliacoes':view.innerHTML=title('Provas e projetos','Datas informadas pelos estudantes; confirmar nos canais oficiais.')+`<div class="panel">${assessments(D.assess)}</div>`;break;case'gestao':management();break;case'biblioteca':view.innerHTML=title('Biblioteca','Materiais técnicos e referências de mercado.')+panels([...D.resources,...D.disc.filter(d=>d.track==='Digitais').flatMap(d=>d.links)]);break;case'carreira':view.innerHTML=title('Carreira e oportunidades','Links compartilhados no curso; verificar condições e prazos.')+panels(D.career)+'<h2>TSMC DNA Internship 2027</h2><div class="panel">Taiwan, verão de 2027. Inscrição anunciada até 28/02/2027. Elegibilidade anunciada: graduação a partir do 3º ano, mestrado e doutorado. Remuneração, acomodação e transporte conforme anúncio; verificar edital.</div>';break;case'contatos':view.innerHTML=title('Coordenação','Canais institucionais informados no curso.')+'<div class="panel"><h3>João Baptista dos Santos Martins — UFSM</h3><a class="link" href="mailto:coord-esp-micro@ufsm.br">coord-esp-micro@ufsm.br</a><a class="link" href="mailto:joao-baptista.martins@ufsm.br">joao-baptista.martins@ufsm.br</a><p><strong>WhatsApp:</strong> <a href="https://wa.me/555599727189" target="_blank" rel="noopener noreferrer" aria-label="Conversar com João Baptista da UFSM no WhatsApp">+55 55 9972-7189</a></p></div>';break;default:home()}}
 window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)});document.getElementById('theme').onclick=()=>{document.body.classList.toggle('dark');try{localStorage.setItem('theme',document.body.classList.contains('dark')?'dark':'light')}catch{}};try{if(localStorage.getItem('theme')==='dark')document.body.classList.add('dark')}catch{}render();
+
+function menu(){
+  const button=document.getElementById('menuToggle');
+  const nav=document.getElementById('nav');
+  function show(visible){
+    nav.hidden=!visible;
+    document.body.classList.toggle('menu-hidden',!visible);
+    button.setAttribute('aria-expanded',String(visible));
+    button.textContent=visible?'Ocultar menu':'Mostrar menu';
+  }
+  try {show(localStorage.getItem('menuHidden')!=='true')} catch {show(true)}
+  button.onclick=()=>{
+    show(nav.hidden);
+    try {localStorage.setItem('menuHidden',String(nav.hidden))} catch {}
+  };
+}
+menu();

@@ -1,148 +1,283 @@
 window.CI_DATA = {
   "events": [
     {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-05T13:30-03:00",
+      "end": "2026-10-05T17:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-06T08:30-03:00",
+      "end": "2026-10-06T12:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-06T13:30-03:00",
+      "end": "2026-10-06T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-07T08:30-03:00",
+      "end": "2026-10-07T12:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-07T13:30-03:00",
+      "end": "2026-10-07T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-08T08:30-03:00",
+      "end": "2026-10-08T12:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-08T13:30-03:00",
+      "end": "2026-10-08T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-09T08:30-03:00",
+      "end": "2026-10-09T12:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-09T13:30-03:00",
+      "end": "2026-10-09T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
       "name": "Sem aulas — Feriado (12 de outubro)",
       "start": "2026-10-12",
       "end": "2026-10-13",
       "allDay": true
     },
     {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-13T08:30-03:00",
+      "end": "2026-10-13T12:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-13T13:30-03:00",
+      "end": "2026-10-13T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-14T08:30-03:00",
+      "end": "2026-10-14T12:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-14T13:30-03:00",
+      "end": "2026-10-14T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-15T08:30-03:00",
+      "end": "2026-10-15T10:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-15T13:30-03:00",
+      "end": "2026-10-15T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Introdução à Microeletrônica",
+      "start": "2026-10-16T13:30-03:00",
+      "end": "2026-10-16T15:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
       "name": "Lógica Digital",
       "start": "2026-10-19T13:30-03:00",
       "end": "2026-10-19T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-10-19T15:30-03:00",
       "end": "2026-10-19T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-10-20T08:30-03:00",
       "end": "2026-10-20T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-10-20T10:30-03:00",
       "end": "2026-10-20T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-10-20T13:30-03:00",
+      "end": "2026-10-20T15:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Lógica Digital",
+      "start": "2026-10-20T15:30-03:00",
       "end": "2026-10-20T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-10-21T08:30-03:00",
       "end": "2026-10-21T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-10-21T10:30-03:00",
       "end": "2026-10-21T11:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-10-21T11:30-03:00",
       "end": "2026-10-21T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-10-21T13:30-03:00",
       "end": "2026-10-21T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-10-21T15:30-03:00",
       "end": "2026-10-21T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Mercado de Semicondutores",
-      "start": "2026-10-23T08:00-03:00",
-      "end": "2026-10-23T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Mercado de Semicondutores",
-      "start": "2026-10-23T14:00-03:00",
-      "end": "2026-10-23T17:00-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-10-26T08:30-03:00",
       "end": "2026-10-26T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-10-26T10:30-03:00",
       "end": "2026-10-26T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-10-26T13:30-03:00",
       "end": "2026-10-26T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-10-26T15:30-03:00",
       "end": "2026-10-26T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-10-27T08:30-03:00",
       "end": "2026-10-27T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-10-27T10:30-03:00",
       "end": "2026-10-27T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-10-27T13:30-03:00",
+      "end": "2026-10-27T15:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Lógica Digital",
+      "start": "2026-10-27T15:30-03:00",
       "end": "2026-10-27T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-10-28T08:30-03:00",
       "end": "2026-10-28T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-10-28T10:30-03:00",
       "end": "2026-10-28T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-10-28T13:30-03:00",
-      "end": "2026-10-28T17:30-03:00",
-      "allDay": false
+      "end": "2026-10-28T15:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Feriado",
-      "start": "2026-10-30T08:30-03:00",
-      "end": "2026-10-30T17:30-03:00",
-      "allDay": false
+      "name": "Arquitetura ASIC e FPGA",
+      "start": "2026-10-28T15:30-03:00",
+      "end": "2026-10-28T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Sem aulas — Finados",
@@ -153,230 +288,254 @@ window.CI_DATA = {
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-11-03T08:30-03:00",
+      "end": "2026-11-03T10:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Introdução à Linguagem de Descrição de Hardware",
+      "start": "2026-11-03T10:30-03:00",
       "end": "2026-11-03T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-03T13:30-03:00",
       "end": "2026-11-03T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-03T15:30-03:00",
       "end": "2026-11-03T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-11-04T08:30-03:00",
       "end": "2026-11-04T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-11-04T10:30-03:00",
       "end": "2026-11-04T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-04T13:30-03:00",
       "end": "2026-11-04T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-04T15:30-03:00",
       "end": "2026-11-04T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Novos Negócios em Semicondutores",
-      "start": "2026-11-06T08:00-03:00",
-      "end": "2026-11-06T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Criando um Novo Negócio",
-      "start": "2026-11-06T14:00-03:00",
-      "end": "2026-11-06T18:00-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-11-09T08:30-03:00",
       "end": "2026-11-09T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-09T10:30-03:00",
       "end": "2026-11-09T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-09T13:30-03:00",
       "end": "2026-11-09T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-09T15:30-03:00",
       "end": "2026-11-09T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-10T08:30-03:00",
       "end": "2026-11-10T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-10T10:30-03:00",
       "end": "2026-11-10T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-10T13:30-03:00",
+      "end": "2026-11-10T15:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Lógica Digital",
+      "start": "2026-11-10T15:30-03:00",
       "end": "2026-11-10T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-11-11T08:30-03:00",
       "end": "2026-11-11T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-11T10:30-03:00",
       "end": "2026-11-11T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-11T13:30-03:00",
       "end": "2026-11-11T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-11T15:30-03:00",
       "end": "2026-11-11T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Novos Negócios em Semicondutores",
-      "start": "2026-11-13T08:00-03:00",
-      "end": "2026-11-13T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Criando um Novo Negócio",
-      "start": "2026-11-13T14:00-03:00",
-      "end": "2026-11-13T18:00-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-11-16T08:30-03:00",
       "end": "2026-11-16T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-16T10:30-03:00",
       "end": "2026-11-16T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-16T13:30-03:00",
       "end": "2026-11-16T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-16T15:30-03:00",
       "end": "2026-11-16T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-17T08:30-03:00",
       "end": "2026-11-17T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-17T10:30-03:00",
       "end": "2026-11-17T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-11-17T13:30-03:00",
       "end": "2026-11-17T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-11-17T15:30-03:00",
       "end": "2026-11-17T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-18T08:30-03:00",
       "end": "2026-11-18T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-18T10:30-03:00",
       "end": "2026-11-18T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-18T13:30-03:00",
       "end": "2026-11-18T14:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-18T15:30-03:00",
       "end": "2026-11-18T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-19T08:30-03:00",
       "end": "2026-11-19T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-11-19T10:30-03:00",
       "end": "2026-11-19T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-11-19T13:30-03:00",
       "end": "2026-11-19T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-11-19T15:30-03:00",
       "end": "2026-11-19T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Sem aulas — Dia da Consciência Negra",
@@ -388,445 +547,505 @@ window.CI_DATA = {
       "name": "Projeto Físico",
       "start": "2026-11-23T08:30-03:00",
       "end": "2026-11-23T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-23T10:30-03:00",
       "end": "2026-11-23T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-23T13:30-03:00",
       "end": "2026-11-23T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-23T15:30-03:00",
       "end": "2026-11-23T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-24T08:30-03:00",
       "end": "2026-11-24T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-11-24T10:30-03:00",
       "end": "2026-11-24T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-11-24T13:30-03:00",
       "end": "2026-11-24T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-24T15:30-03:00",
       "end": "2026-11-24T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-25T08:30-03:00",
       "end": "2026-11-25T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-25T10:30-03:00",
       "end": "2026-11-25T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-25T13:30-03:00",
       "end": "2026-11-25T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-25T15:30-03:00",
       "end": "2026-11-25T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-11-26T08:30-03:00",
-      "end": "2026-11-26T10:30-03:00",
-      "allDay": false
+      "end": "2026-11-26T11:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-11-26T10:30-03:00",
       "end": "2026-11-26T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-11-26T13:30-03:00",
       "end": "2026-11-26T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-26T15:30-03:00",
       "end": "2026-11-26T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Novos Negócios em Semicondutores",
-      "start": "2026-11-27T09:00-03:00",
-      "end": "2026-11-27T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Criando um Novo Negócio",
-      "start": "2026-11-27T14:00-03:00",
-      "end": "2026-11-27T17:00-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-30T08:30-03:00",
       "end": "2026-11-30T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-11-30T10:30-03:00",
       "end": "2026-11-30T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-11-30T13:30-03:00",
       "end": "2026-11-30T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-11-30T15:30-03:00",
       "end": "2026-11-30T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-12-01T08:30-03:00",
       "end": "2026-12-01T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-01T10:30-03:00",
       "end": "2026-12-01T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-12-01T13:30-03:00",
       "end": "2026-12-01T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-12-01T15:30-03:00",
       "end": "2026-12-01T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-02T08:30-03:00",
       "end": "2026-12-02T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-02T10:30-03:00",
       "end": "2026-12-02T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-12-02T13:30-03:00",
       "end": "2026-12-02T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-12-02T15:30-03:00",
       "end": "2026-12-02T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-03T08:30-03:00",
       "end": "2026-12-03T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-03T10:30-03:00",
       "end": "2026-12-03T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
-      "start": "2026-12-03T12:30-03:00",
+      "name": "Introdução à Verificação",
+      "start": "2026-12-03T13:30-03:00",
       "end": "2026-12-03T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-12-03T15:30-03:00",
       "end": "2026-12-03T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Planejamento Financeiro e Captação de Recursos",
-      "start": "2026-12-04T08:00-03:00",
-      "end": "2026-12-04T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Empreendedorismo, Inovação e Ecossistema",
-      "start": "2026-12-04T14:00-03:00",
-      "end": "2026-12-04T18:00-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-07T08:30-03:00",
       "end": "2026-12-07T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-07T10:30-03:00",
       "end": "2026-12-07T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-12-07T13:30-03:00",
       "end": "2026-12-07T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-12-07T15:30-03:00",
       "end": "2026-12-07T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Lógica Digital",
+      "start": "2026-12-08T08:30-03:00",
+      "end": "2026-12-08T10:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-08T10:30-03:00",
       "end": "2026-12-08T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Introdução à Verificação",
+      "start": "2026-12-08T13:30-03:00",
+      "end": "2026-12-08T15:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Projeto Físico",
+      "start": "2026-12-08T15:30-03:00",
+      "end": "2026-12-08T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-09T08:30-03:00",
       "end": "2026-12-09T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-09T10:30-03:00",
       "end": "2026-12-09T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-12-09T13:30-03:00",
       "end": "2026-12-09T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura ASIC e FPGA",
       "start": "2026-12-09T15:30-03:00",
       "end": "2026-12-09T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-10T08:30-03:00",
       "end": "2026-12-10T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-10T10:30-03:00",
       "end": "2026-12-10T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
-      "start": "2026-12-10T12:30-03:00",
+      "name": "Introdução à Verificação",
+      "start": "2026-12-10T13:30-03:00",
       "end": "2026-12-10T14:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Introdução à Verificação",
       "start": "2026-12-10T14:30-03:00",
       "end": "2026-12-10T15:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Empreendedorismo, Inovação e Ecossistema",
-      "start": "2026-12-11T08:00-03:00",
-      "end": "2026-12-11T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Empreendedorismo, Inovação e Ecossistema",
-      "start": "2026-12-11T14:00-03:00",
-      "end": "2026-12-11T18:00-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-14T08:30-03:00",
       "end": "2026-12-14T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-14T10:30-03:00",
       "end": "2026-12-14T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-12-14T13:30-03:00",
       "end": "2026-12-14T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-12-14T15:30-03:00",
       "end": "2026-12-14T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2026-12-15T08:30-03:00",
+      "end": "2026-12-15T10:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-15T10:30-03:00",
       "end": "2026-12-15T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Verificação Formal",
+      "start": "2026-12-15T13:30-03:00",
+      "end": "2026-12-15T15:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Verificação Formal",
+      "start": "2026-12-15T15:30-03:00",
+      "end": "2026-12-15T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-16T08:30-03:00",
       "end": "2026-12-16T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-16T10:30-03:00",
       "end": "2026-12-16T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-12-16T13:30-03:00",
       "end": "2026-12-16T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-16T15:30-03:00",
       "end": "2026-12-16T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-17T08:30-03:00",
       "end": "2026-12-17T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-17T10:30-03:00",
       "end": "2026-12-17T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2026-12-17T13:30-03:00",
       "end": "2026-12-17T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2026-12-17T15:30-03:00",
       "end": "2026-12-17T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Planejamento Financeiro e Captação de Recursos",
-      "start": "2026-12-18T08:00-03:00",
-      "end": "2026-12-18T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Planejamento Financeiro e Captação de Recursos",
-      "start": "2026-12-18T14:00-03:00",
-      "end": "2026-12-18T18:00-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-12-21T08:30-03:00",
       "end": "2026-12-21T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-21T10:30-03:00",
       "end": "2026-12-21T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Lógica Digital",
       "start": "2026-12-21T13:30-03:00",
       "end": "2026-12-21T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Projeto Físico",
       "start": "2026-12-21T15:30-03:00",
       "end": "2026-12-21T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-22T08:30-03:00",
       "end": "2026-12-22T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2026-12-22T10:30-03:00",
       "end": "2026-12-22T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2026-12-22T13:30-03:00",
       "end": "2026-12-22T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2026-12-22T15:30-03:00",
       "end": "2026-12-22T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Sem aulas — Recesso de fim de ano",
@@ -835,304 +1054,466 @@ window.CI_DATA = {
       "allDay": true
     },
     {
+      "name": "Projeto Físico",
+      "start": "2026-12-23T10:30-03:00",
+      "end": "2026-12-23T12:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Projeto Físico",
+      "start": "2026-12-23T15:30-03:00",
+      "end": "2026-12-23T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2027-01-04T08:30-03:00",
+      "end": "2027-01-04T10:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Projeto Físico",
+      "start": "2027-01-04T10:30-03:00",
+      "end": "2027-01-04T12:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Estruturas de Teste em Projeto Físico",
+      "start": "2027-01-04T13:30-03:00",
+      "end": "2027-01-04T15:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Projeto Físico",
+      "start": "2027-01-04T15:30-03:00",
+      "end": "2027-01-04T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-05T08:30-03:00",
       "end": "2027-01-05T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-05T10:30-03:00",
       "end": "2027-01-05T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-05T13:30-03:00",
       "end": "2027-01-05T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-05T15:30-03:00",
       "end": "2027-01-05T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-07T08:30-03:00",
       "end": "2027-01-07T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-07T10:30-03:00",
       "end": "2027-01-07T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-07T13:30-03:00",
       "end": "2027-01-07T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-07T15:30-03:00",
       "end": "2027-01-07T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Planejamento Financeiro e Captação de Recursos",
-      "start": "2027-01-08T08:00-03:00",
-      "end": "2027-01-08T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Planejamento Financeiro e Captação de Recursos",
-      "start": "2027-01-08T14:00-03:00",
-      "end": "2027-01-08T18:00-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-11T08:30-03:00",
       "end": "2027-01-11T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-11T10:30-03:00",
       "end": "2027-01-11T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-11T13:30-03:00",
       "end": "2027-01-11T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Verificação Formal",
+      "start": "2027-01-11T15:30-03:00",
+      "end": "2027-01-11T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-12T08:30-03:00",
       "end": "2027-01-12T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-12T10:30-03:00",
       "end": "2027-01-12T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-12T13:30-03:00",
       "end": "2027-01-12T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-12T15:30-03:00",
       "end": "2027-01-12T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-14T08:30-03:00",
       "end": "2027-01-14T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-14T10:30-03:00",
       "end": "2027-01-14T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-14T13:30-03:00",
       "end": "2027-01-14T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-14T15:30-03:00",
       "end": "2027-01-14T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Planejamento Financeiro e Captação de Recursos",
-      "start": "2027-01-15T08:00-03:00",
-      "end": "2027-01-15T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Proposta de Valor",
-      "start": "2027-01-15T14:00-03:00",
-      "end": "2027-01-15T18:00-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-19T08:30-03:00",
       "end": "2027-01-19T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-19T10:30-03:00",
       "end": "2027-01-19T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-19T13:30-03:00",
       "end": "2027-01-19T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-19T15:30-03:00",
       "end": "2027-01-19T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-21T08:30-03:00",
       "end": "2027-01-21T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-21T10:30-03:00",
       "end": "2027-01-21T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-21T13:30-03:00",
       "end": "2027-01-21T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-21T15:30-03:00",
       "end": "2027-01-21T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Proposta de Valor",
-      "start": "2027-01-22T08:00-03:00",
-      "end": "2027-01-22T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Proposta de Valor",
-      "start": "2027-01-22T14:00-03:00",
-      "end": "2027-01-22T18:00-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-25T08:30-03:00",
       "end": "2027-01-25T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-25T10:30-03:00",
       "end": "2027-01-25T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-25T13:30-03:00",
+      "end": "2027-01-25T15:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Estruturas de Teste em Projeto Físico",
+      "start": "2027-01-25T15:30-03:00",
       "end": "2027-01-25T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-26T08:30-03:00",
       "end": "2027-01-26T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-26T10:30-03:00",
       "end": "2027-01-26T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-26T13:30-03:00",
       "end": "2027-01-26T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-26T15:30-03:00",
       "end": "2027-01-26T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"RISCV\")",
       "start": "2027-01-27T08:30-03:00",
       "end": "2027-01-27T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-27T10:30-03:00",
       "end": "2027-01-27T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-27T13:30-03:00",
       "end": "2027-01-27T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-27T15:30-03:00",
       "end": "2027-01-27T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-28T10:30-03:00",
       "end": "2027-01-28T11:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Estruturas de Teste em Projeto Físico",
       "start": "2027-01-28T11:30-03:00",
       "end": "2027-01-28T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-28T13:30-03:00",
       "end": "2027-01-28T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-01-28T15:30-03:00",
       "end": "2027-01-28T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Proposta de Valor",
-      "start": "2027-01-29T08:00-03:00",
-      "end": "2027-01-29T12:00-03:00",
-      "allDay": false
+      "name": "Seminários e Avaliações (\"RISCV\")",
+      "start": "2027-02-01T08:30-03:00",
+      "end": "2027-02-01T10:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Proposta de Valor",
-      "start": "2027-01-29T14:00-03:00",
-      "end": "2027-01-29T18:00-03:00",
-      "allDay": false
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2027-02-01T10:30-03:00",
+      "end": "2027-02-01T12:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2027-02-01T13:30-03:00",
+      "end": "2027-02-01T15:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Estruturas de Teste em Projeto Físico",
+      "start": "2027-02-01T15:30-03:00",
+      "end": "2027-02-01T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2027-02-02T08:30-03:00",
+      "end": "2027-02-02T10:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2027-02-02T10:30-03:00",
+      "end": "2027-02-02T12:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Verificação Formal",
+      "start": "2027-02-02T13:30-03:00",
+      "end": "2027-02-02T15:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Verificação Formal",
+      "start": "2027-02-02T15:30-03:00",
+      "end": "2027-02-02T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Seminários e Avaliações (\"RISCV\")",
+      "start": "2027-02-03T08:30-03:00",
+      "end": "2027-02-03T10:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2027-02-03T10:30-03:00",
+      "end": "2027-02-03T12:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2027-02-03T13:30-03:00",
+      "end": "2027-02-03T15:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Estruturas de Teste em Projeto Físico",
+      "start": "2027-02-03T15:30-03:00",
+      "end": "2027-02-03T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Seminários e Avaliações (\"RISCV\")",
+      "start": "2027-02-04T08:30-03:00",
+      "end": "2027-02-04T10:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
+    },
+    {
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2027-02-04T10:30-03:00",
+      "end": "2027-02-04T12:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2027-02-04T13:30-03:00",
+      "end": "2027-02-04T15:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2027-02-04T15:30-03:00",
+      "end": "2027-02-04T17:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Sem aulas — Recesso de Carnaval",
@@ -1144,451 +1525,435 @@ window.CI_DATA = {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-15T08:30-03:00",
       "end": "2027-02-15T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-15T10:30-03:00",
       "end": "2027-02-15T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-02-15T13:30-03:00",
       "end": "2027-02-15T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-15T15:30-03:00",
       "end": "2027-02-15T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-16T10:30-03:00",
       "end": "2027-02-16T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-02-16T13:30-03:00",
       "end": "2027-02-16T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-02-16T15:30-03:00",
       "end": "2027-02-16T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-17T08:30-03:00",
       "end": "2027-02-17T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-17T10:30-03:00",
       "end": "2027-02-17T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-17T13:30-03:00",
       "end": "2027-02-17T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-02-17T15:30-03:00",
       "end": "2027-02-17T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"RISCV\")",
       "start": "2027-02-18T08:30-03:00",
       "end": "2027-02-18T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-18T10:30-03:00",
       "end": "2027-02-18T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-02-18T13:30-03:00",
       "end": "2027-02-18T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-02-18T15:30-03:00",
       "end": "2027-02-18T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Proposta de Valor",
-      "start": "2027-02-19T10:00-03:00",
-      "end": "2027-02-19T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"RISCV\")",
       "start": "2027-02-22T08:30-03:00",
       "end": "2027-02-22T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-22T10:30-03:00",
       "end": "2027-02-22T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-22T13:30-03:00",
       "end": "2027-02-22T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"RISCV\")",
       "start": "2027-02-22T15:30-03:00",
       "end": "2027-02-22T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-23T08:30-03:00",
       "end": "2027-02-23T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-23T10:30-03:00",
       "end": "2027-02-23T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-02-23T13:30-03:00",
       "end": "2027-02-23T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-02-23T15:30-03:00",
       "end": "2027-02-23T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"RISCV\")",
       "start": "2027-02-24T08:30-03:00",
       "end": "2027-02-24T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-24T10:30-03:00",
       "end": "2027-02-24T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-02-24T13:30-03:00",
       "end": "2027-02-24T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-24T15:30-03:00",
       "end": "2027-02-24T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"RISCV\")",
       "start": "2027-02-25T08:30-03:00",
       "end": "2027-02-25T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-02-25T10:30-03:00",
-      "end": "2027-02-25T13:30-03:00",
-      "allDay": false
+      "end": "2027-02-25T11:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-02-25T13:30-03:00",
       "end": "2027-02-25T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-02-25T15:30-03:00",
       "end": "2027-02-25T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-03-01T08:30-03:00",
-      "end": "2027-03-01T12:30-03:00",
-      "allDay": false
+      "end": "2027-03-01T10:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Arquitetura e Organização de Sistemas Digitais",
+      "start": "2027-03-01T10:30-03:00",
+      "end": "2027-03-01T12:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Verificação Formal",
       "start": "2027-03-01T13:30-03:00",
       "end": "2027-03-01T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-01T15:30-03:00",
       "end": "2027-03-01T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"RISCV\")",
       "start": "2027-03-02T08:30-03:00",
       "end": "2027-03-02T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"Tópicos\")",
       "start": "2027-03-02T10:30-03:00",
       "end": "2027-03-02T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-02T13:30-03:00",
       "end": "2027-03-02T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-02T15:30-03:00",
       "end": "2027-03-02T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-03T10:30-03:00",
       "end": "2027-03-03T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-03T13:30-03:00",
       "end": "2027-03-03T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-03T15:30-03:00",
       "end": "2027-03-03T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-04T08:30-03:00",
       "end": "2027-03-04T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"Tópicos\")",
       "start": "2027-03-04T10:30-03:00",
       "end": "2027-03-04T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-04T13:30-03:00",
       "end": "2027-03-04T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-04T15:30-03:00",
       "end": "2027-03-04T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Empreendedorismo, Inovação e Ecossistema",
-      "start": "2027-03-05T09:00-03:00",
-      "end": "2027-03-05T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Planejamento Financeiro e Captação de Recursos",
-      "start": "2027-03-05T14:00-03:00",
-      "end": "2027-03-05T18:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-08T08:30-03:00",
-      "end": "2027-03-08T12:30-03:00",
-      "allDay": false
+      "end": "2027-03-08T10:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
+      "start": "2027-03-08T10:30-03:00",
+      "end": "2027-03-08T12:30-03:00",
+      "allDay": false,
+      "mode": "Prática"
+    },
+    {
+      "name": "Verificação Formal",
       "start": "2027-03-08T13:30-03:00",
       "end": "2027-03-08T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-08T15:30-03:00",
       "end": "2027-03-08T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"Tópicos\")",
       "start": "2027-03-09T10:30-03:00",
       "end": "2027-03-09T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-09T13:30-03:00",
       "end": "2027-03-09T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-09T15:30-03:00",
       "end": "2027-03-09T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Seminários e Avaliações",
-      "start": "2027-03-10T08:30-03:00",
-      "end": "2027-03-10T12:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-10T13:30-03:00",
       "end": "2027-03-10T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-10T15:30-03:00",
       "end": "2027-03-10T17:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-11T08:30-03:00",
       "end": "2027-03-11T10:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Prática"
     },
     {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"Tópicos\")",
       "start": "2027-03-11T10:30-03:00",
       "end": "2027-03-11T12:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Seminários e Avaliações",
+      "name": "Seminários e Avaliações (\"Tópicos\")",
       "start": "2027-03-11T13:30-03:00",
       "end": "2027-03-11T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal e Funcional",
-      "start": "2027-03-11T15:30-03:00",
-      "end": "2027-03-11T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Planejamento Financeiro e Captação de Recursos",
-      "start": "2027-03-12T10:00-03:00",
-      "end": "2027-03-12T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Seminários e Avaliações",
-      "start": "2027-03-12T13:30-03:00",
-      "end": "2027-03-12T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Seminários e Avaliações",
-      "start": "2027-03-15T08:30-03:00",
-      "end": "2027-03-15T12:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-15T13:30-03:00",
       "end": "2027-03-15T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Seminários e Avaliações",
-      "start": "2027-03-16T08:30-03:00",
-      "end": "2027-03-16T12:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-16T13:30-03:00",
-      "end": "2027-03-16T15:30-03:00",
-      "allDay": false
+      "end": "2027-03-16T10:30-03:00",
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Seminários e Avaliações",
-      "start": "2027-03-17T08:30-03:00",
-      "end": "2027-03-17T12:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-17T13:30-03:00",
       "end": "2027-03-17T15:30-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     },
     {
-      "name": "Seminários e Avaliações",
-      "start": "2027-03-18T08:30-03:00",
-      "end": "2027-03-18T12:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Verificação Formal e Funcional",
+      "name": "Verificação Formal",
       "start": "2027-03-18T13:30-03:00",
       "end": "2027-03-18T15:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Seminários e Avaliações",
-      "start": "2027-03-19T10:30-03:00",
-      "end": "2027-03-19T12:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Seminários e Avaliações",
-      "start": "2027-03-19T13:30-03:00",
-      "end": "2027-03-19T17:30-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Mercado de Semicondutores",
-      "start": "2027-03-26T08:00-03:00",
-      "end": "2027-03-26T12:00-03:00",
-      "allDay": false
-    },
-    {
-      "name": "Mercado de Semicondutores",
-      "start": "2027-03-26T14:00-03:00",
-      "end": "2027-03-26T18:00-03:00",
-      "allDay": false
+      "allDay": false,
+      "mode": "Teórica"
     }
   ],
   "disc": [
