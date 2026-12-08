@@ -196,6 +196,18 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
+      "name": "Mercado de Semicondutores",
+      "start": "2026-10-23T08:00-03:00",
+      "end": "2026-10-23T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Mercado de Semicondutores",
+      "start": "2026-10-23T14:00-03:00",
+      "end": "2026-10-23T17:00-03:00",
+      "allDay": false
+    },
+    {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-10-26T08:30-03:00",
       "end": "2026-10-26T10:30-03:00",
@@ -342,6 +354,18 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
+      "name": "Novos Negócios em Semicondutores",
+      "start": "2026-11-06T08:00-03:00",
+      "end": "2026-11-06T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Criando um Novo Negócio",
+      "start": "2026-11-06T14:00-03:00",
+      "end": "2026-11-06T18:00-03:00",
+      "allDay": false
+    },
+    {
       "name": "Introdução à Linguagem de Descrição de Hardware",
       "start": "2026-11-09T08:30-03:00",
       "end": "2026-11-09T10:30-03:00",
@@ -424,6 +448,18 @@ window.CI_DATA = {
       "end": "2026-11-11T17:30-03:00",
       "allDay": false,
       "mode": "Prática"
+    },
+    {
+      "name": "Novos Negócios em Semicondutores",
+      "start": "2026-11-13T08:00-03:00",
+      "end": "2026-11-13T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Criando um Novo Negócio",
+      "start": "2026-11-13T14:00-03:00",
+      "end": "2026-11-13T18:00-03:00",
+      "allDay": false
     },
     {
       "name": "Introdução à Linguagem de Descrição de Hardware",
@@ -656,6 +692,18 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
+      "name": "Novos Negócios em Semicondutores",
+      "start": "2026-11-27T09:00-03:00",
+      "end": "2026-11-27T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Criando um Novo Negócio",
+      "start": "2026-11-27T14:00-03:00",
+      "end": "2026-11-27T17:00-03:00",
+      "allDay": false
+    },
+    {
       "name": "Projeto Físico",
       "start": "2026-11-30T08:30-03:00",
       "end": "2026-11-30T10:30-03:00",
@@ -766,6 +814,18 @@ window.CI_DATA = {
       "end": "2026-12-03T17:30-03:00",
       "allDay": false,
       "mode": "Prática"
+    },
+    {
+      "name": "Planejamento Financeiro e Captação de Recursos",
+      "start": "2026-12-04T08:00-03:00",
+      "end": "2026-12-04T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Empreendedorismo, Inovação e Ecossistema",
+      "start": "2026-12-04T14:00-03:00",
+      "end": "2026-12-04T18:00-03:00",
+      "allDay": false
     },
     {
       "name": "Projeto Físico",
@@ -880,6 +940,18 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
+      "name": "Empreendedorismo, Inovação e Ecossistema",
+      "start": "2026-12-11T08:00-03:00",
+      "end": "2026-12-11T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Empreendedorismo, Inovação e Ecossistema",
+      "start": "2026-12-11T14:00-03:00",
+      "end": "2026-12-11T18:00-03:00",
+      "allDay": false
+    },
+    {
       "name": "Projeto Físico",
       "start": "2026-12-14T08:30-03:00",
       "end": "2026-12-14T10:30-03:00",
@@ -992,6 +1064,18 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
+      "name": "Planejamento Financeiro e Captação de Recursos",
+      "start": "2026-12-18T08:00-03:00",
+      "end": "2026-12-18T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Planejamento Financeiro e Captação de Recursos",
+      "start": "2026-12-18T14:00-03:00",
+      "end": "2026-12-18T18:00-03:00",
+      "allDay": false
+    },
+    {
       "name": "Lógica Digital",
       "start": "2026-12-21T08:30-03:00",
       "end": "2026-12-21T10:30-03:00",
@@ -1048,12 +1132,6 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
-      "name": "Recesso de fim de ano",
-      "start": "2026-12-24",
-      "end": "2027-01-04",
-      "allDay": true
-    },
-    {
       "name": "Projeto Físico",
       "start": "2026-12-23T10:30-03:00",
       "end": "2026-12-23T12:30-03:00",
@@ -1066,6 +1144,12 @@ window.CI_DATA = {
       "end": "2026-12-23T17:30-03:00",
       "allDay": false,
       "mode": "Prática"
+    },
+    {
+      "name": "Recesso de fim de ano",
+      "start": "2026-12-24",
+      "end": "2027-01-04",
+      "allDay": true
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
@@ -1152,6 +1236,18 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
+      "name": "Planejamento Financeiro e Captação de Recursos",
+      "start": "2027-01-08T08:00-03:00",
+      "end": "2027-01-08T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Planejamento Financeiro e Captação de Recursos",
+      "start": "2027-01-08T14:00-03:00",
+      "end": "2027-01-08T18:00-03:00",
+      "allDay": false
+    },
+    {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-11T08:30-03:00",
       "end": "2027-01-11T10:30-03:00",
@@ -1236,6 +1332,18 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
+      "name": "Planejamento Financeiro e Captação de Recursos",
+      "start": "2027-01-15T08:00-03:00",
+      "end": "2027-01-15T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Proposta de Valor",
+      "start": "2027-01-15T14:00-03:00",
+      "end": "2027-01-15T18:00-03:00",
+      "allDay": false
+    },
+    {
       "name": "Arquitetura e Organização de Sistemas Digitais",
       "start": "2027-01-19T08:30-03:00",
       "end": "2027-01-19T10:30-03:00",
@@ -1290,6 +1398,18 @@ window.CI_DATA = {
       "end": "2027-01-21T17:30-03:00",
       "allDay": false,
       "mode": "Prática"
+    },
+    {
+      "name": "Proposta de Valor",
+      "start": "2027-01-22T08:00-03:00",
+      "end": "2027-01-22T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Proposta de Valor",
+      "start": "2027-01-22T14:00-03:00",
+      "end": "2027-01-22T18:00-03:00",
+      "allDay": false
     },
     {
       "name": "Arquitetura e Organização de Sistemas Digitais",
@@ -1402,6 +1522,18 @@ window.CI_DATA = {
       "end": "2027-01-28T17:30-03:00",
       "allDay": false,
       "mode": "Prática"
+    },
+    {
+      "name": "Proposta de Valor",
+      "start": "2027-01-29T08:00-03:00",
+      "end": "2027-01-29T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Proposta de Valor",
+      "start": "2027-01-29T14:00-03:00",
+      "end": "2027-01-29T18:00-03:00",
+      "allDay": false
     },
     {
       "name": "Seminários e Avaliações (\"RISCV\")",
@@ -1627,6 +1759,12 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
+      "name": "Proposta de Valor",
+      "start": "2027-02-19T10:00-03:00",
+      "end": "2027-02-19T12:00-03:00",
+      "allDay": false
+    },
+    {
       "name": "Seminários e Avaliações (\"RISCV\")",
       "start": "2027-02-22T08:30-03:00",
       "end": "2027-02-22T10:30-03:00",
@@ -1844,6 +1982,18 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
+      "name": "Empreendedorismo, Inovação e Ecossistema",
+      "start": "2027-03-05T09:00-03:00",
+      "end": "2027-03-05T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Planejamento Financeiro e Captação de Recursos",
+      "start": "2027-03-05T14:00-03:00",
+      "end": "2027-03-05T18:00-03:00",
+      "allDay": false
+    },
+    {
       "name": "Verificação Formal",
       "start": "2027-03-08T08:30-03:00",
       "end": "2027-03-08T10:30-03:00",
@@ -1928,6 +2078,12 @@ window.CI_DATA = {
       "mode": "Teórica"
     },
     {
+      "name": "Planejamento Financeiro e Captação de Recursos",
+      "start": "2027-03-12T10:00-03:00",
+      "end": "2027-03-12T12:00-03:00",
+      "allDay": false
+    },
+    {
       "name": "Verificação Formal",
       "start": "2027-03-15T13:30-03:00",
       "end": "2027-03-15T15:30-03:00",
@@ -1954,6 +2110,18 @@ window.CI_DATA = {
       "end": "2027-03-18T15:30-03:00",
       "allDay": false,
       "mode": "Teórica"
+    },
+    {
+      "name": "Mercado de Semicondutores",
+      "start": "2027-03-26T08:00-03:00",
+      "end": "2027-03-26T12:00-03:00",
+      "allDay": false
+    },
+    {
+      "name": "Mercado de Semicondutores",
+      "start": "2027-03-26T14:00-03:00",
+      "end": "2027-03-26T18:00-03:00",
+      "allDay": false
     }
   ],
   "disc": [
