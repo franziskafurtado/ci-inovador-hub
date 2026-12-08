@@ -1048,7 +1048,7 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
-      "name": "Sem aulas — Recesso de fim de ano",
+      "name": "Recesso previsto na agenda anterior · a planilha registra aulas em 23/12 e 04/01",
       "start": "2026-12-23",
       "end": "2027-01-05",
       "allDay": true
