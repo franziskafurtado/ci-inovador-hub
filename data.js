@@ -1048,9 +1048,9 @@ window.CI_DATA = {
       "mode": "Prática"
     },
     {
-      "name": "Recesso previsto na agenda anterior · a planilha registra aulas em 23/12 e 04/01",
-      "start": "2026-12-23",
-      "end": "2027-01-05",
+      "name": "Recesso de fim de ano",
+      "start": "2026-12-24",
+      "end": "2027-01-04",
       "allDay": true
     },
     {
@@ -1937,7 +1937,7 @@ window.CI_DATA = {
     {
       "name": "Verificação Formal",
       "start": "2027-03-16T13:30-03:00",
-      "end": "2027-03-16T10:30-03:00",
+      "end": "2027-03-16T15:30-03:00",
       "allDay": false,
       "mode": "Teórica"
     },
@@ -2202,7 +2202,7 @@ window.CI_DATA = {
       "2026-12-23",
       "Prova — Projeto Físico",
       "Leonardo",
-      "Conflita com o recesso previsto"
+      "Informada por alunos"
     ],
     [
       "2027-01-07",

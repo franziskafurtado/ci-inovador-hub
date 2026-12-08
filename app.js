@@ -8,7 +8,7 @@ const links=ls=>ls.length?ls.map(l=>`<a class="link" href="${e(l.url)}" target="
 const panels=ls=>`<div class="panel">${links(ls)}</div>`;
 const title=(t,s)=>`<h1>${e(t)}</h1><p class="muted">${e(s)}</p>`;
 const assessments=ls=>ls.map(a=>`<div class="item"><div class="date">${date(a[0])}</div><div><strong>${e(a[1])}</strong><p class="muted">${e(a[2])}</p><small class="warn">${e(a[3])}</small></div></div>`).join('');
-const holidays=[['12/10/2026','Feriado'],['28/10/2026','Feriado previsto no slide'],['02/11/2026','Finados'],['20/11/2026','Feriado'],['23/12/2026 a 04/01/2027','Recesso de fim de ano'],['06/02/2027 a 14/02/2027','Recesso de Carnaval']];
+const holidays=[['12/10/2026','Feriado'],['28/10/2026','Feriado previsto no slide'],['02/11/2026','Finados'],['20/11/2026','Feriado'],['24/12/2026 a 03/01/2027','Recesso de fim de ano'],['06/02/2027 a 14/02/2027','Recesso de Carnaval']];
 function home(){
   const rows = D.disc.map(d => `<tr><td><a href="#estudo/${e(d.code)}">${e(d.name)}</a></td><td>${e(d.code)}</td><td>${d.hours} h</td></tr>`).join('');
   const upcoming = D.assess.filter(a => a[0] >= now()).sort((a,b) => a[0].localeCompare(b[0]));
