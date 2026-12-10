@@ -2357,8 +2357,7 @@ window.CI_DATA = {
     [
       "2026-12-07",
       "Prova — ASICs e FPGAs",
-      "Alexandre",
-      "Informada por alunos"
+      "Alexandre"
     ],
     [
       "2026-12-14",
@@ -2375,26 +2374,22 @@ window.CI_DATA = {
     [
       "2026-12-22",
       "Prova — Verificação",
-      "Joseana",
-      "Informada por alunos"
+      "Joseana"
     ],
     [
       "2026-12-22",
       "Prova — Arquitetura",
-      "",
-      "Informada por alunos"
+      ""
     ],
     [
       "2026-12-23",
       "Prova — Projeto Físico",
-      "Leonardo",
-      "Informada por alunos"
+      "Leonardo"
     ],
     [
       "2027-01-07",
       "Projeto — Verificação",
-      "Joseana",
-      "Informada por alunos"
+      "Joseana"
     ],
     [
       "2027-01",
