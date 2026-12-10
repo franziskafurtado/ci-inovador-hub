@@ -111,7 +111,12 @@ function menu(){
 menu();
 const portalNotice = document.getElementById('portalNotice');
 try { portalNotice.open = localStorage.getItem('noticeClosed') !== 'true'; } catch {}
+function updateNoticeLabel() {
+  portalNotice.querySelector('summary').textContent = portalNotice.open ? 'Ocultar aviso' : 'Mostrar aviso do portal';
+}
+updateNoticeLabel();
 portalNotice.addEventListener('toggle', () => {
+  updateNoticeLabel();
   try { localStorage.setItem('noticeClosed', String(!portalNotice.open)); } catch {}
 });
 async function courseDocuments() {
