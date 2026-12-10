@@ -2359,15 +2359,15 @@ window.CI_DATA = {
       "Informada por alunos"
     ],
     [
-      "2026-12-19",
-      "Projeto — Lógica Digital",
-      "Lucas",
-      "Possível adiamento para 2027"
-    ],
-    [
       "2026-12-22",
       "Prova — Verificação",
       "Joseana",
+      "Informada por alunos"
+    ],
+    [
+      "2026-12-22",
+      "Prova — Arquitetura",
+      "",
       "Informada por alunos"
     ],
     [
@@ -2381,6 +2381,12 @@ window.CI_DATA = {
       "Projeto — Verificação",
       "Joseana",
       "Informada por alunos"
+    ],
+    [
+      "2027-01",
+      "Projeto — Lógica Digital",
+      "Lucas",
+      "Dia a definir"
     ]
   ],
   "plan": [

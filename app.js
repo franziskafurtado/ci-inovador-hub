@@ -7,11 +7,11 @@ const now=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',year
 const links=ls=>ls.length?ls.map(l=>`<a class="link" href="${e(l.url)}" target="_blank" rel="noopener noreferrer">${e(l.title)} ↗</a>`).join(''):'<p class="muted">Link ainda não catalogado.</p>';
 const panels=ls=>`<div class="panel">${links(ls)}</div>`;
 const title=(t,s)=>`<h1>${e(t)}</h1><p class="muted">${e(s)}</p>`;
-const assessments=ls=>ls.map(a=>`<div class="item"><div class="date">${date(a[0])}</div><div><strong>${e(a[1])}</strong><p class="muted">${e(a[2])}</p><small class="warn">${e(a[3])}</small></div></div>`).join('');
+const assessments=ls=>ls.map(a=>`<div class="item"><div class="date">${a[0].length === 7 ? a[0].split('-').reverse().join('/') : date(a[0])}</div><div><strong>${e(a[1])}</strong><p class="muted">${e(a[2])}</p><small class="warn">${e(a[3])}</small></div></div>`).join('');
 const holidays=[['12/10/2026','Feriado'],['28/10/2026','Feriado previsto no slide'],['02/11/2026','Finados'],['20/11/2026','Feriado'],['24/12/2026 a 03/01/2027','Recesso de fim de ano'],['06/02/2027 a 14/02/2027','Recesso de Carnaval']];
 function home(){
   const rows = D.disc.map(d => `<tr><td><a href="#estudo/${e(d.code)}">${e(d.name)}</a></td><td>${e(d.code)}</td><td>${d.hours} h</td></tr>`).join('');
-  const upcoming = D.assess.filter(a => a[0] >= now()).sort((a,b) => a[0].localeCompare(b[0]));
+  const upcoming = D.assess.filter(a => a[0].length === 7 ? a[0] >= now().slice(0,7) : a[0] >= now()).sort((a,b) => a[0].localeCompare(b[0]));
   view.innerHTML = '<h1>Agenda acadêmica</h1><section><h2>Próximas avaliações</h2><div class="panel">'+(assessments(upcoming)||'Nenhuma avaliação futura registrada.')+'</div></section><section id="homeCalendar"></section><section><h2>Disciplinas</h2><div class="course-sheet"><table><thead><tr><th>Disciplina</th><th>Código</th><th>Carga horária</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
   calendar(document.getElementById('homeCalendar'));
 }
@@ -44,13 +44,13 @@ function calendar(target = view, planning = false){
   document.getElementById('prevWeek').disabled=weeks.indexOf(selected)<=0;
   document.getElementById('nextWeek').disabled=weeks.indexOf(selected)>=weeks.length-1;
   if (planning) {
-    const tasks = D.assess.filter(a => a[0] >= selected && a[0] <= iso(end));
+    const tasks = D.assess.filter(a => a[0].length === 10 && a[0] >= selected && a[0] <= iso(end));
     document.getElementById('plannerTasks').innerHTML = assessments(tasks) || '<p>Nenhuma entrega ou avaliação registrada nesta semana.</p>';
   }
   const matching=D.events.filter(ev=>eventMatches(ev,q));
   const periods=matching.filter(ev=>ev.allDay&&ev.end.slice(0,10)>iso(addDays(start,0))&&ev.start.slice(0,10)<=iso(end)&&ev.end.slice(0,10)>iso(addDays(dateObj(ev.start.slice(0,10)),1)));
   document.getElementById('calendarPeriods').innerHTML=periods.map(ev=>{const lastDay=addDays(dateObj(ev.end.slice(0,10)),-1);return `<div class="period-banner"><strong>${e(ev.name)}</strong><span>${date(ev.start)} – ${date(iso(lastDay))}</span></div>`}).join('');
-  const weekendDeadlines=D.assess.filter(a=>a[0]>=iso(addDays(start,5))&&a[0]<=iso(end)&&(!q||norm(a.join(' ')).includes(norm(q))));
+  const weekendDeadlines=D.assess.filter(a=>a[0].length===10&&a[0]>=iso(addDays(start,5))&&a[0]<=iso(end)&&(!q||norm(a.join(' ')).includes(norm(q))));
   document.getElementById('calendarPeriods').innerHTML+=weekendDeadlines.map(a=>`<div class="period-banner"><strong>${e(a[1])} — prazo no fim de semana</strong><span>${date(a[0])} · ${e(a[3])}</span></div>`).join('');
   let count=0;
   document.getElementById('weekBoard').innerHTML=weekdayNames.map((name,i)=>{
