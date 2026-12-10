@@ -2163,6 +2163,10 @@ window.CI_DATA = {
         {
           "title": "Moodle UFSM — Projeto Físico",
           "url": "https://ead06.proj.ufsm.br/course/view.php?id=101299"
+        },
+        {
+          "title": "Materiais de Projeto Físico",
+          "url": "https://drive.google.com/drive/folders/1J86u563aB4roI6USQspvqm2Zla6x7Us8"
         }
       ],
       "code": "DELCPG015",
@@ -2622,6 +2626,10 @@ window.CI_DATA = {
     ]
   ],
   "access": [
+    {
+      "title": "Presença — Introdução à Verificação",
+      "url": "https://docs.google.com/spreadsheets/d/1l0r63ewI7x9349MtGvBTKu0NEVbhCfiICe90sarYCmM/edit?gid=0#gid=0"
+    },
     {
       "title": "Portal estudantil UFSM",
       "url": "https://portal.ufsm.br/estudantil"
