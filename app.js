@@ -118,6 +118,7 @@ async function courseDocuments() {
   const repo = 'franziskafurtado/ci-inovador-hub';
   const names = {
     "logica-digital-trabalho-final.pdf": "Lógica Digital — Trabalho final da disciplina",
+    "tb_tolerancias.sv": "Lógica Digital — Trabalho final · tb_tolerancias.sv",
     '06-MIPS_Multiciclo_Bloco_Op.pptx': '06 · MIPS multiciclo — Bloco operativo',
     '07-MIPS_Multiciclo_Bloco_Ctrl.pptx': '07 · MIPS multiciclo — Bloco de controle',
     '07-MIPS_Multiciclo_Sinais_de_Controle.pptx': '07 · MIPS multiciclo — Sinais de controle'

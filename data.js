@@ -2154,6 +2154,10 @@ window.CI_DATA = {
         {
           "title": "Trabalho final da disciplina (PDF)",
           "url": "materiais/logica-digital-trabalho-final.pdf"
+        },
+        {
+          "title": "Trabalho final — tb_tolerancias.sv (SystemVerilog)",
+          "url": "materiais/tb_tolerancias.sv"
         }
       ],
       "code": "DELCPG010",
