@@ -2353,10 +2353,10 @@ window.CI_DATA = {
       "Informada por alunos"
     ],
     [
-      "2026-12-09",
+      "2026-12-14",
       "Projeto — ASICs e FPGAs (ULA8)",
       "Alexandre",
-      "Informada por alunos"
+      "Prazo prorrogado devido à indisponibilidade do Moodle."
     ],
     [
       "2026-12-22",
