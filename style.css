@@ -45,9 +45,9 @@ nav[hidden]{display:none}.menu-hidden .layout{grid-template-columns:minmax(0,1fr
 .dark .theory{background:var(--accent);color:var(--bg)}.dark .practice{background:var(--soft);color:var(--text)}
 .dark :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
-.layout{display:block}
-header #menuToggle{margin:0;flex:none;width:44px;height:44px;color:var(--accent)}
-header .brand{margin-right:auto}
-#nav{flex-direction:row;flex-wrap:wrap;align-items:center;padding:6px clamp(10px,1.5vw,28px);gap:2px;border:0;border-bottom:1px solid var(--line)}
-#nav a{padding:8px 10px}
-@media(max-width:700px){#nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));white-space:normal}#nav[hidden]{display:none}}
+#portalHeader[hidden]{display:none}
+.header-handle{position:relative;height:0;z-index:1}
+#headerToggle{position:absolute;right:clamp(14px,2vw,30px);top:0;display:grid;place-items:center;width:36px;height:24px;background:var(--soft);color:var(--accent);border:1px solid var(--line);border-top:0;border-radius:0 0 8px 8px}
+#headerToggle[aria-expanded="false"] svg{transform:rotate(180deg)}
+@media(min-width:701px){main{padding-top:30px}}
+@media(max-width:700px){.menu-panel{padding-right:54px}}

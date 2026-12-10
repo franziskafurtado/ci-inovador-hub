@@ -161,3 +161,17 @@ async function courseDocuments() {
     status.innerHTML = `Para consultar a lista completa, <a href="https://github.com/${repo}/tree/main/materiais">abra a pasta no GitHub</a>.`;
   }
 }
+
+const headerToggle = document.getElementById('headerToggle');
+const portalHeader = document.getElementById('portalHeader');
+function setHeaderCollapsed(collapsed) {
+  portalHeader.hidden = collapsed;
+  headerToggle.setAttribute('aria-expanded', String(!collapsed));
+  headerToggle.title = collapsed ? 'Mostrar cabeçalho' : 'Recolher cabeçalho';
+  headerToggle.setAttribute('aria-label', headerToggle.title);
+}
+try { setHeaderCollapsed(localStorage.getItem('headerCollapsed') === 'true'); } catch {}
+headerToggle.onclick = () => {
+  setHeaderCollapsed(!portalHeader.hidden);
+  try { localStorage.setItem('headerCollapsed', String(portalHeader.hidden)); } catch {}
+};
