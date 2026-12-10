@@ -28,3 +28,15 @@ nav[hidden]{display:none}.menu-hidden .layout{grid-template-columns:minmax(0,1fr
 .planner h1{margin-top:0}.planner .week-caption{text-align:right}.planner .week-board{gap:0;border:1px solid var(--line)}.planner .week-day{border-radius:0;border-width:0 1px 0 0}.planner .calendar-footnote{display:none}
 .planner-deliveries{margin-top:24px;padding-bottom:12px;border-bottom:1px dotted var(--muted)}
 #attendanceToggle{background:var(--soft);color:var(--accent);border:1px solid var(--line);border-radius:6px;padding:8px 14px}
+
+.menu-panel{min-width:0;background:var(--card);border-right:1px solid var(--line)}
+.menu-panel nav{border-right:0;padding-top:6px}
+#menuToggle{display:grid;place-items:center;width:40px;height:40px;margin:8px 6px 2px auto;border:0;border-radius:8px;background:transparent;color:var(--muted)}
+#menuToggle:hover,#menuToggle:focus-visible{background:var(--soft);color:var(--accent)}
+.panel-icon{display:block;width:19px;height:15px;border:1.7px solid currentColor;border-radius:4px;position:relative}
+.panel-icon::before{content:"";position:absolute;top:0;bottom:0;left:5px;border-left:1.5px solid currentColor}
+.menu-hidden .layout{grid-template-columns:48px minmax(0,1fr)}
+.notice summary{cursor:pointer;font-weight:600;width:fit-content}
+.notice[open] summary{margin-bottom:6px}.notice[open] .when-closed,.notice:not([open]) .when-open{display:none}
+.notice:not([open]){border-color:transparent;background:transparent;color:var(--muted);padding:4px 0}
+@media(max-width:700px){.menu-panel{display:flex;align-items:center;border-right:0;border-bottom:1px solid var(--line)}.menu-panel nav{min-width:0;border:0}.menu-panel #menuToggle{flex:none;margin:2px 4px}}

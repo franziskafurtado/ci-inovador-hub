@@ -99,7 +99,8 @@ function menu(){
     nav.hidden=!visible;
     document.body.classList.toggle('menu-hidden',!visible);
     button.setAttribute('aria-expanded',String(visible));
-    button.textContent=visible?'Ocultar menu':'Mostrar menu';
+    button.title=visible?'Ocultar menu':'Mostrar menu';
+    button.setAttribute('aria-label',button.title);
   }
   try {show(localStorage.getItem('menuHidden')!=='true')} catch {show(true)}
   button.onclick=()=>{
@@ -108,6 +109,11 @@ function menu(){
   };
 }
 menu();
+const portalNotice = document.getElementById('portalNotice');
+try { portalNotice.open = localStorage.getItem('noticeClosed') !== 'true'; } catch {}
+portalNotice.addEventListener('toggle', () => {
+  try { localStorage.setItem('noticeClosed', String(!portalNotice.open)); } catch {}
+});
 async function courseDocuments() {
   const repo = 'franziskafurtado/ci-inovador-hub';
   const names = {
