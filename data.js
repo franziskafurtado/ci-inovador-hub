@@ -2150,6 +2150,10 @@ window.CI_DATA = {
         {
           "title": "Moodle UFSM — Lógica Digital",
           "url": "https://ead06.proj.ufsm.br/course/view.php?id=101269"
+        },
+        {
+          "title": "Trabalho final da disciplina (PDF)",
+          "url": "materiais/logica-digital-trabalho-final.pdf"
         }
       ],
       "code": "DELCPG010",
@@ -2357,6 +2361,12 @@ window.CI_DATA = {
       "Projeto — ASICs e FPGAs (ULA8)",
       "Alexandre",
       "Prazo prorrogado devido à indisponibilidade do Moodle."
+    ],
+    [
+      "2026-12-17",
+      "Exercício — Lógica Digital",
+      "Lucas",
+      "Prazo sujeito a adiamento devido à indisponibilidade do Moodle."
     ],
     [
       "2026-12-22",

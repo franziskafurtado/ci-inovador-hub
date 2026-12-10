@@ -84,6 +84,7 @@ function study(code) {
     return `<section class="panel study-section"><h2>${heading}</h2>${items ? '<ul>'+items+'</ul>' : '<p class="muted">'+empty+'</p>'}<a href="https://github.com/franziskafurtado/ci-inovador-hub/issues/new?${e(params)}" target="_blank" rel="noopener noreferrer">${action} pelo GitHub ↗</a></section>`;
   }
   view.innerHTML = '<a class="study-link" href="#disciplinas">← Disciplinas</a>'+title(d.name,d.code+' · '+d.hours+' h · '+d.prof)+
+    (d.links.length ? panels(d.links) : '') +
     section('Tópicos de prova',material.topics,'Ainda não há tópicos de prova registrados para esta disciplina.','Sugerir tópico')+
     section('Simulados',material.quizzes,'Ainda não há simulados publicados para esta disciplina.','Enviar simulado');
 }
@@ -110,6 +111,7 @@ menu();
 async function courseDocuments() {
   const repo = 'franziskafurtado/ci-inovador-hub';
   const names = {
+    "logica-digital-trabalho-final.pdf": "Lógica Digital — Trabalho final da disciplina",
     '06-MIPS_Multiciclo_Bloco_Op.pptx': '06 · MIPS multiciclo — Bloco operativo',
     '07-MIPS_Multiciclo_Bloco_Ctrl.pptx': '07 · MIPS multiciclo — Bloco de controle',
     '07-MIPS_Multiciclo_Sinais_de_Controle.pptx': '07 · MIPS multiciclo — Sinais de controle'
