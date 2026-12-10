@@ -38,7 +38,17 @@ function remindAttendance() {
     const key = 'attendance:'+lesson.start+':'+lesson.name;
     try {
       if (localStorage.getItem(key)) continue;
-      new Notification(lesson.name, {body:'Aula teórica · Lembre de marcar presença.', tag:key});
+      const sheet = lesson.name === 'Introdução à Verificação'
+        && window.CI_DATA.disc.find(d => d.code === 'DELCPG033')?.links.find(link => link.title === 'Controle de presença')?.url;
+      const notice = new Notification(lesson.name, {
+        body: sheet ? 'Clique para abrir a planilha de presença.' : 'Aula teórica · Lembre de marcar presença.',
+        tag: key
+      });
+      if (sheet) notice.onclick = () => {
+        window.focus();
+        window.location.assign(sheet);
+        notice.close();
+      };
       localStorage.setItem(key,'yes');
     } catch {
       const status = document.getElementById('attendanceStatus');
