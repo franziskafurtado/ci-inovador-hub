@@ -52,4 +52,4 @@ nav[hidden]{display:none}.menu-hidden .layout{grid-template-columns:minmax(0,1fr
 @media(min-width:701px){main{padding-top:30px}}
 @media(max-width:700px){.menu-panel{padding-right:54px}}
 
-.brand .track-name{font-size:.62em;font-weight:500;letter-spacing:0;white-space:nowrap;color:var(--text)}
+.brand .track-name{display:block;margin:2px 0 0 3.4em;font-size:.62em;font-weight:600;letter-spacing:0;white-space:nowrap;color:var(--text)}
