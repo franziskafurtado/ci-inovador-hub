@@ -2377,11 +2377,6 @@ window.CI_DATA = {
       "Joseana"
     ],
     [
-      "2026-12-22",
-      "Prova — Arquitetura",
-      ""
-    ],
-    [
       "2026-12-23",
       "Prova — Projeto Físico",
       "Leonardo"
