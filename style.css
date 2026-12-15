@@ -62,7 +62,26 @@ nav[hidden]{display:none}.menu-hidden .layout{grid-template-columns:minmax(0,1fr
 @media(max-width:880px){.document-grid{grid-template-columns:minmax(0,1fr)}}
 
 .planner a.event-card{color:var(--text);text-decoration:none}
-.planner a.event-card strong{text-decoration:underline;text-underline-offset:3px}
+  .planner a[href="#estudo/DELCPG008"] { --lesson-bg: #e9e6f6; --lesson-edge: #8876ac; }
+  .planner a[href="#estudo/DELCPG009"] { --lesson-bg: #e2f1ed; --lesson-edge: #579682; }
+  .planner a[href="#estudo/DELCPG010"] { --lesson-bg: #dcecff; --lesson-edge: #638eca; }
+  .planner a[href="#estudo/DELCPG011"] { --lesson-bg: #fce1ed; --lesson-edge: #c27799; }
+  .planner a[href="#estudo/DELCPG012"] { --lesson-bg: #fce9cb; --lesson-edge: #c59146; }
+  .planner a[href="#estudo/DELCPG013"] { --lesson-bg: #e8e0fa; --lesson-edge: #9578c2; }
+  .planner a[href="#estudo/DELCPG014"] { --lesson-bg: #d3f2ed; --lesson-edge: #459c91; }
+  .planner a[href="#estudo/DELCPG015"] { --lesson-bg: #ffded1; --lesson-edge: #ce7c5b; }
+  .planner a[href="#estudo/DELCPG016"] { --lesson-bg: #f6e1d6; --lesson-edge: #ad795e; }
+  .planner a[href="#estudo/DELCPG027"] { --lesson-bg: #e9f2cf; --lesson-edge: #92a454; }
+  .planner a[href="#estudo/DELCPG028"] { --lesson-bg: #f7dce0; --lesson-edge: #bc6f80; }
+  .planner a[href="#estudo/DELCPG029"] { --lesson-bg: #d8f0fa; --lesson-edge: #5e9eb8; }
+  .planner a[href="#estudo/DELCPG030"] { --lesson-bg: #fff2c2; --lesson-edge: #b79839; }
+  .planner a[href="#estudo/DELCPG031"] { --lesson-bg: #f1dff6; --lesson-edge: #a96ab4; }
+  .planner a[href="#estudo/DELCPG032"] { --lesson-bg: #d9eed6; --lesson-edge: #74a26d; }
+  .planner a[href="#estudo/DELCPG033"] { --lesson-bg: #dfe4ff; --lesson-edge: #7888c7; }
+body:not(.dark) .planner a.event-card {
+  background: var(--lesson-bg, var(--bg));
+  border-left-color: var(--lesson-edge, var(--accent));
+}
 .planner a.event-card:hover{border-color:var(--accent)}
 #attendanceBanner{position:sticky;top:6px;z-index:2;padding:12px;margin:10px 0;background:var(--notice);color:var(--warn);border:1px solid currentColor;border-radius:8px}
 #attendanceBanner button,#attendanceTest{margin:6px;padding:7px 12px;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:8px}
