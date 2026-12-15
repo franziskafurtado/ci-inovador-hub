@@ -16,7 +16,46 @@ function home(){
   view.innerHTML = '<h1>Agenda acadêmica</h1><section><h2>Próximas avaliações</h2><div class="panel">'+(assessments(upcoming)||'Nenhuma avaliação futura registrada.')+'</div></section><section id="homeCalendar"></section><section><h2>Disciplinas</h2><div class="course-sheet"><table><thead><tr><th>Disciplina</th><th>Código</th><th>Carga horária</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
   calendar(document.getElementById('homeCalendar'));
 }
-function disciplines(){view.innerHTML=title('Disciplinas','Filtre por trilha, professor ou assunto.')+'<div class="filters"><input id="q" placeholder="Pesquisar disciplina ou professor" aria-label="Pesquisar disciplina"><select id="track" aria-label="Trilha"><option value="">Todas as trilhas</option><option>Digitais</option><option>Gestão</option><option>Geral</option></select></div><div class="grid" id="results"></div>';let q=document.getElementById('q'),t=document.getElementById('track');function render(){document.getElementById('results').innerHTML=D.disc.filter(d=>(!t.value||d.track===t.value)&&norm(JSON.stringify(d)).includes(norm(q.value))).map(d=>`<article class="card"><span class="tag">${e(d.track)} ${e(d.code)} · ${d.hours} h</span><h3 style="margin-top:10px">${e(d.name)}</h3><p class="muted">${e(d.prof)}</p>${links([...d.links,...(P.discipline?.[d.name]||[])])}</article>`).join('')||'<p>Nenhum resultado.</p>'}q.oninput=t.onchange=render;render()}
+function documentGroups() {
+  return {
+    'Arquitetura e Organização de Sistemas Digitais': [
+      ['06 · MIPS multiciclo — Bloco operativo','06-MIPS_Multiciclo_Bloco_Op.pptx'],
+      ['07 · MIPS multiciclo — Bloco de controle','07-MIPS_Multiciclo_Bloco_Ctrl.pptx'],
+      ['07 · MIPS multiciclo — Sinais de controle','07-MIPS_Multiciclo_Sinais_de_Controle.pptx'],
+      ['08 · MIPS — Implementação do controle','08-MIPS-Implementacao-Ctrl.pptx'],
+      ['09 · MIPS — Pipeline','09-MIPS-Pipeline.pptx']
+    ],
+    'Gestão': [
+      ['Propriedade intelectual','https://docs.google.com/presentation/u/0/d/17mcix5qR8jVP46VkNaXda-7f2ZhQEi5f6cHsv6hptKM/mobilepresent'],
+      ['Gestão do conhecimento','https://docs.google.com/presentation/d/1_A7n7JDPw0q5LpaT4uqsBdbTkzP3BUkugc9BYqWdo6g/edit?slide=id.p#slide=id.p']
+    ],
+    'Lógica Digital': [
+      ['Aula 15 · Boas práticas em sistemas com sinais assíncronos e diferentes domínios de clock','logica-aula-15.pdf'],
+      ['Trabalho final · Enunciado','logica-digital-trabalho-final.pdf'],
+      ['Trabalho final · tb_tolerancias.sv','tb_tolerancias.sv']
+    ],
+    'Projeto Físico': [
+      ['Aula 11 · Projeto físico','11_projeto-fisico.pdf'],
+      ['Laboratório 11 · Arquivos da prática','lab11.zip']
+    ]
+  };
+}
+function courseLinks(course) {
+  return [...course.links, ...(P.discipline?.[course.name] || [])];
+}
+function courseResources(course) {
+  const subject = course.code === 'DELCPG027' ? 'Gestão' : course.name;
+  const files = documentGroups()[subject] || [];
+  const resources = new Map(courseLinks(course).map(link => [link.url, link]));
+  for (const [label, file] of files) {
+    const external = file.startsWith('https://');
+    const url = external ? file : 'materiais/' + encodeURIComponent(file);
+    const type = external ? 'Slides' : file.split('.').pop().toUpperCase();
+    if (!resources.has(url)) resources.set(url, {url, title: label + ' (' + type + ')'});
+  }
+  return '<h2>Links e materiais</h2>' + panels([...resources.values()]);
+}
+function disciplines(){view.innerHTML=title('Disciplinas','Filtre por trilha, professor ou assunto.')+'<div class="filters"><input id="q" placeholder="Pesquisar disciplina ou professor" aria-label="Pesquisar disciplina"><select id="track" aria-label="Trilha"><option value="">Todas as trilhas</option><option>Digitais</option><option>Gestão</option><option>Geral</option></select></div><div class="grid" id="results"></div>';let q=document.getElementById('q'),t=document.getElementById('track');function render(){document.getElementById('results').innerHTML=D.disc.filter(d=>(!t.value||d.track===t.value)&&norm(JSON.stringify(d)).includes(norm(q.value))).map(d=>`<article class="card"><span class="tag">${e(d.track)} ${e(d.code)} · ${d.hours} h</span><h3 style="margin-top:10px"><a href="#estudo/${e(d.code)}">${e(d.name)}</a></h3><p class="muted">${e(d.prof)}</p>${links(courseLinks(d))}</article>`).join('')||'<p>Nenhum resultado.</p>'}q.oninput=t.onchange=render;render()}
 function lessonCard(ev, planning) {
   const time = ev.allDay ? 'Dia inteiro' : `${ev.start.slice(11,16)}–${ev.end <= ev.start ? 'término a confirmar' : ev.end.slice(11,16)}`;
   const name = ev.name.replace(/ \(".*"\)$/, '');
@@ -94,7 +133,7 @@ function study(code) {
     return `<section class="panel study-section"><h2>${heading}</h2>${items ? '<ul>'+items+'</ul>' : '<p class="muted">'+empty+'</p>'}<a href="https://github.com/franziskafurtado/ci-inovador-hub/issues/new?${e(params)}" target="_blank" rel="noopener noreferrer">${action} pelo GitHub ↗</a></section>`;
   }
   view.innerHTML = '<a class="study-link" href="#disciplinas">← Disciplinas</a>'+title(d.name,d.code+' · '+d.hours+' h · '+d.prof)+
-    (d.links.length ? panels(d.links) : '') +
+    courseResources(d) +
     section('Tópicos de prova',material.topics,'Ainda não há tópicos de prova registrados para esta disciplina.','Sugerir tópico')+
     section('Simulados',material.quizzes,'Ainda não há simulados publicados para esta disciplina.','Enviar simulado');
 }
@@ -147,28 +186,7 @@ portalNotice.addEventListener('toggle', () => {
 });
 async function courseDocuments() {
   const repo = 'franziskafurtado/ci-inovador-hub';
-  const groups = {
-    'Arquitetura e Organização de Sistemas Digitais': [
-      ['06 · MIPS multiciclo — Bloco operativo','06-MIPS_Multiciclo_Bloco_Op.pptx'],
-      ['07 · MIPS multiciclo — Bloco de controle','07-MIPS_Multiciclo_Bloco_Ctrl.pptx'],
-      ['07 · MIPS multiciclo — Sinais de controle','07-MIPS_Multiciclo_Sinais_de_Controle.pptx'],
-      ['08 · MIPS — Implementação do controle','08-MIPS-Implementacao-Ctrl.pptx'],
-      ['09 · MIPS — Pipeline','09-MIPS-Pipeline.pptx']
-    ],
-    'Gestão': [
-      ['Propriedade intelectual','https://docs.google.com/presentation/u/0/d/17mcix5qR8jVP46VkNaXda-7f2ZhQEi5f6cHsv6hptKM/mobilepresent'],
-      ['Gestão do conhecimento','https://docs.google.com/presentation/d/1_A7n7JDPw0q5LpaT4uqsBdbTkzP3BUkugc9BYqWdo6g/edit?slide=id.p#slide=id.p']
-    ],
-    'Lógica Digital': [
-      ['Aula 15 · Boas práticas em sistemas com sinais assíncronos e diferentes domínios de clock','logica-aula-15.pdf'],
-      ['Trabalho final · Enunciado','logica-digital-trabalho-final.pdf'],
-      ['Trabalho final · tb_tolerancias.sv','tb_tolerancias.sv']
-    ],
-    'Projeto Físico': [
-      ['Aula 11 · Projeto físico','11_projeto-fisico.pdf'],
-      ['Laboratório 11 · Arquivos da prática','lab11.zip']
-    ]
-  };
+  const groups = documentGroups();
   function card(subject, entries) {
     const items = entries.map(([label, file]) => {
       const external = file.startsWith('https://');
