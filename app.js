@@ -4,7 +4,7 @@ const e=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt
 const norm=x=>String(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const date=x=>x?x.slice(0,10).split('-').reverse().join('/'):'A definir';
 const now=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-const links=ls=>ls.length?ls.map(l=>`<a class="link" href="${e(l.url)}" target="_blank" rel="noopener noreferrer">${e(l.title)} ↗</a>`).join(''):'<p class="muted">Link ainda não catalogado.</p>';
+const links=ls=>ls.length?ls.map(l=>l.url.startsWith("#") ? `<a class="link" href="${e(l.url)}">${e(l.title)}</a>` : `<a class="link" href="${e(l.url)}" target="_blank" rel="noopener noreferrer">${e(l.title)} ↗</a>`).join(''):'<p class="muted">Link ainda não catalogado.</p>';
 const panels=ls=>`<div class="panel">${links(ls)}</div>`;
 const title=(t,s)=>`<h1>${e(t)}</h1><p class="muted">${e(s)}</p>`;
 const assessments=ls=>ls.map(a=>`<div class="item"><div class="date">${a[0].length === 7 ? a[0].split('-').reverse().join('/') : date(a[0])}</div><div><strong>${e(a[1])}</strong><p class="muted">${e(a[2])}</p>${a[3] ? `<small class="warn">${e(a[3])}</small>` : ''}</div></div>`).join('');
@@ -41,7 +41,9 @@ function documentGroups() {
   };
 }
 function courseLinks(course) {
-  return [...course.links, ...(P.discipline?.[course.name] || [])];
+  const resources = [...course.links, ...(P.discipline?.[course.name] || [])];
+  if (course.track === 'Gestão') resources.push({title: 'Plano de Gestão', url: '#gestao'});
+  return resources;
 }
 function courseResources(course) {
   const subject = course.code === 'DELCPG027' ? 'Gestão' : course.name;
