@@ -2360,18 +2360,6 @@ window.CI_DATA = {
       "Alexandre"
     ],
     [
-      "2026-12-14",
-      "Projeto — ASICs e FPGAs (ULA8)",
-      "Alexandre",
-      "Prazo prorrogado devido à indisponibilidade do Moodle."
-    ],
-    [
-      "2026-12-17",
-      "Exercício — Lógica Digital",
-      "Lucas",
-      "Prazo sujeito a adiamento devido à indisponibilidade do Moodle."
-    ],
-    [
       "2026-12-22",
       "Prova — Verificação",
       "Joseana"
@@ -2380,6 +2368,11 @@ window.CI_DATA = {
       "2026-12-23",
       "Prova — Projeto Físico",
       "Leonardo"
+    ],
+    [
+      "2026-12-24",
+      "Exercício — Lógica Digital",
+      "Lucas"
     ],
     [
       "2027-01-07",
@@ -2391,6 +2384,12 @@ window.CI_DATA = {
       "Projeto — Lógica Digital",
       "Lucas",
       "Dia a definir"
+    ],
+    [
+      "",
+      "Projeto — ASICs e FPGAs (ULA8)",
+      "Alexandre",
+      "A entrega depende do retorno do Moodle."
     ]
   ],
   "plan": [

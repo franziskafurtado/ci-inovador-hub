@@ -11,7 +11,8 @@ const assessments=ls=>ls.map(a=>`<div class="item"><div class="date">${a[0].leng
 const holidays=[['12/10/2026','Feriado'],['28/10/2026','Feriado previsto no slide'],['02/11/2026','Finados'],['20/11/2026','Feriado'],['24/12/2026 a 03/01/2027','Recesso de fim de ano'],['06/02/2027 a 14/02/2027','Recesso de Carnaval']];
 function home(){
   const rows = D.disc.map(d => `<tr><td><a href="#estudo/${e(d.code)}">${e(d.name)}</a></td><td>${e(d.code)}</td><td>${d.hours} h</td></tr>`).join('');
-  const upcoming = D.assess.filter(a => a[0].length === 7 ? a[0] >= now().slice(0,7) : a[0] >= now()).sort((a,b) => a[0].localeCompare(b[0]));
+  const today = now();
+  const upcoming = D.assess.filter(([deadline]) => !deadline || deadline >= today.slice(0, deadline.length));
   view.innerHTML = '<h1>Agenda acadêmica</h1><section><h2>Próximas avaliações</h2><div class="panel">'+(assessments(upcoming)||'Nenhuma avaliação futura registrada.')+'</div></section><section id="homeCalendar"></section><section><h2>Disciplinas</h2><div class="course-sheet"><table><thead><tr><th>Disciplina</th><th>Código</th><th>Carga horária</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
   calendar(document.getElementById('homeCalendar'));
 }
