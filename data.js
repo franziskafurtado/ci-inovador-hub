@@ -994,14 +994,14 @@ window.CI_DATA = {
       "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal",
+      "name": "Introdução à Verificação",
       "start": "2026-12-15T13:30-03:00",
       "end": "2026-12-15T15:30-03:00",
       "allDay": false,
       "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal",
+      "name": "Introdução à Verificação",
       "start": "2026-12-15T15:30-03:00",
       "end": "2026-12-15T17:30-03:00",
       "allDay": false,
@@ -1050,14 +1050,14 @@ window.CI_DATA = {
       "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal",
+      "name": "Introdução à Verificação",
       "start": "2026-12-17T13:30-03:00",
       "end": "2026-12-17T15:30-03:00",
       "allDay": false,
       "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal",
+      "name": "Introdução à Verificação",
       "start": "2026-12-17T15:30-03:00",
       "end": "2026-12-17T17:30-03:00",
       "allDay": false,
@@ -1118,14 +1118,14 @@ window.CI_DATA = {
       "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal",
+      "name": "Introdução à Verificação",
       "start": "2026-12-22T13:30-03:00",
       "end": "2026-12-22T15:30-03:00",
       "allDay": false,
       "mode": "Teórica"
     },
     {
-      "name": "Verificação Formal",
+      "name": "Introdução à Verificação",
       "start": "2026-12-22T15:30-03:00",
       "end": "2026-12-22T17:30-03:00",
       "allDay": false,
