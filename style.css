@@ -21,7 +21,7 @@ body:not(.dark) .event-card{border-left-color:#9986af}
 
 .study-link{display:inline-block;margin-top:14px}.study-section{margin:18px 0}.study-section h2{margin-top:0}
 
-nav[hidden]{display:none}.menu-hidden .layout{grid-template-columns:minmax(0,1fr)}#menuToggle{margin-right:auto}.class-mode{align-self:flex-start;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:650}.theory{background:#e7def3;color:#513a66}.practice{background:#d6eee2;color:#25503c}@media(max-width:600px){.week-board{min-width:0;grid-template-columns:1fr}.week-day{min-height:0}.day-events{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}header{flex-wrap:wrap}}
+nav[hidden]{display:none}.menu-hidden .layout{grid-template-columns:minmax(0,1fr)}#menuToggle{margin-right:auto}.class-mode{align-self:flex-end;text-align:right;font-size:11px;font-weight:650}.theory{color:#513a66}.practice{color:#25503c}@media(max-width:600px){.week-board{min-width:0;grid-template-columns:1fr}.week-day{min-height:0}.day-events{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}header{flex-wrap:wrap}}
 
 .planner{background:var(--card);border:1px solid var(--line);padding:clamp(12px,2.5vw,32px);margin:20px 0}
 .planner h1,.planner-deliveries h2{font-family:Georgia,serif;font-weight:normal;letter-spacing:.12em;text-transform:uppercase}
@@ -42,7 +42,7 @@ nav[hidden]{display:none}.menu-hidden .layout{grid-template-columns:minmax(0,1fr
 #theme{display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:50%}
 #theme .sun,.dark #theme .moon{display:none}.dark #theme .sun{display:inline}
 .dark .event-card{border-left-color:var(--muted)}.dark .event-card.special{border-left-color:var(--accent)}
-.dark .theory{background:var(--accent);color:var(--bg)}.dark .practice{background:var(--soft);color:var(--text)}
+.dark .theory{color:var(--accent)}.dark .practice{color:var(--text)}
 .dark :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
 #portalHeader[hidden]{display:none}
