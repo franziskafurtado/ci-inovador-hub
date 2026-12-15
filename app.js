@@ -17,6 +17,16 @@ function home(){
   calendar(document.getElementById('homeCalendar'));
 }
 function disciplines(){view.innerHTML=title('Disciplinas','Filtre por trilha, professor ou assunto.')+'<div class="filters"><input id="q" placeholder="Pesquisar disciplina ou professor" aria-label="Pesquisar disciplina"><select id="track" aria-label="Trilha"><option value="">Todas as trilhas</option><option>Digitais</option><option>Gestão</option><option>Geral</option></select></div><div class="grid" id="results"></div>';let q=document.getElementById('q'),t=document.getElementById('track');function render(){document.getElementById('results').innerHTML=D.disc.filter(d=>(!t.value||d.track===t.value)&&norm(JSON.stringify(d)).includes(norm(q.value))).map(d=>`<article class="card"><span class="tag">${e(d.track)} ${e(d.code)} · ${d.hours} h</span><h3 style="margin-top:10px">${e(d.name)}</h3><p class="muted">${e(d.prof)}</p>${links([...d.links,...(P.discipline?.[d.name]||[])])}</article>`).join('')||'<p>Nenhum resultado.</p>'}q.oninput=t.onchange=render;render()}
+function lessonCard(ev, planning) {
+  const time = ev.allDay ? 'Dia inteiro' : `${ev.start.slice(11,16)}–${ev.end <= ev.start ? 'término a confirmar' : ev.end.slice(11,16)}`;
+  const name = ev.name.replace(/ \(".*"\)$/, '');
+  const course = planning && !ev.allDay && D.disc.find(d =>
+    norm(d.name) === norm(name) || (name === 'Verificação Formal' && d.code === 'DELCPG014'));
+  const mode = ev.mode ? `<span class="class-mode ${ev.mode === 'Prática' ? 'practice' : 'theory'}">${e(ev.mode)}</span>` : '';
+  const body = `<span class="event-time">${e(time)}</span><strong>${e(ev.name)}</strong>${mode}`;
+  if (course) return `<a class="event-card" href="#estudo/${e(course.code)}">${body}</a>`;
+  return `<article class="event-card${ev.allDay ? ' special' : ''}">${body}</article>`;
+}
 function calendar(target = view, planning = false){
  const dateObj=s=>new Date(`${s}T00:00:00Z`);
  const iso=d=>`${d.getUTCFullYear()}-${String(d.getUTCMonth()+1).padStart(2,'0')}-${String(d.getUTCDate()).padStart(2,'0')}`;
@@ -37,7 +47,6 @@ function calendar(target = view, planning = false){
  select.value=selected;
  const weekdayNames=['Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira'];
  const eventMatches=(ev,q)=>!q||norm(ev.name).includes(norm(q));
- const isSpecial=ev=>ev.allDay||/feriado|recesso|sem aulas/i.test(ev.name);
  function render(){
   selected=select.value;
   const start=dateObj(selected),end=addDays(start,6),q=search.value.trim();
@@ -57,7 +66,7 @@ function calendar(target = view, planning = false){
   document.getElementById('weekBoard').innerHTML=weekdayNames.map((name,i)=>{
    const day=addDays(start,i),dayISO=iso(day),dayEvents=matching.filter(ev=>ev.start.slice(0,10)===dayISO&&!(ev.allDay&&ev.end.slice(0,10)>iso(addDays(day,1))));
    count+=dayEvents.length;
-   const cards=dayEvents.map(ev=>{const special=isSpecial(ev);const time=ev.allDay?'Dia inteiro':`${ev.start.slice(11,16)}–${ev.end <= ev.start ? 'término a confirmar' : ev.end.slice(11,16)}`;return `<article class="event-card${special?' special':''}"><span class="event-time">${e(time)}</span><strong>${e(ev.name)}</strong>${ev.mode ? `<span class="class-mode ${ev.mode === 'Prática' ? 'practice' : 'theory'}">${e(ev.mode)}</span>` : ''}${special?'<span class="event-kind">Feriado / sem aula</span>':''}</article>`}).join('');
+   const cards = dayEvents.map(ev => lessonCard(ev, planning)).join('');
    return `<section class="week-day"><div class="day-heading"><span>${name}</span><strong>${String(day.getUTCDate()).padStart(2,'0')}</strong><small>${new Intl.DateTimeFormat('pt-BR',{month:'short',timeZone:'UTC'}).format(day).replace('.','')}</small></div><div class="day-events">${cards||'<p class="day-empty">Sem evento registrado</p>'}</div></section>`;
   }).join('');
   const periodCount=periods.length;

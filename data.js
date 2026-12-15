@@ -2234,6 +2234,10 @@ window.CI_DATA = {
         {
           "title": "Controle de presença",
           "url": "https://docs.google.com/spreadsheets/d/1l0r63ewI7x9349MtGvBTKu0NEVbhCfiICe90sarYCmM/edit?gid=0#gid=0"
+        },
+        {
+          "title": "Pontuação adicional",
+          "url": "https://docs.google.com/spreadsheets/d/1dlHkKeKPJbxBHSIBCrl5qY-QNP_nJQqdkUR42koZ708/edit?usp=drivesdk"
         }
       ],
       "code": "DELCPG033",
@@ -2360,6 +2364,12 @@ window.CI_DATA = {
       "Alexandre"
     ],
     [
+      "2026-12-21",
+      "Projeto — ASICs e FPGAs (ULA8)",
+      "Alexandre",
+      "Entrega pelo Moodle."
+    ],
+    [
       "2026-12-22",
       "Prova — Verificação",
       "Joseana"
@@ -2375,7 +2385,7 @@ window.CI_DATA = {
       "Lucas"
     ],
     [
-      "2027-01-07",
+      "2027-01-14",
       "Projeto — Verificação",
       "Joseana"
     ],
@@ -2384,12 +2394,6 @@ window.CI_DATA = {
       "Projeto — Lógica Digital",
       "Lucas",
       "Dia a definir"
-    ],
-    [
-      "",
-      "Projeto — ASICs e FPGAs (ULA8)",
-      "Alexandre",
-      "A entrega depende do retorno do Moodle."
     ]
   ],
   "plan": [
@@ -2638,6 +2642,10 @@ window.CI_DATA = {
     {
       "title": "Presença — Introdução à Verificação",
       "url": "https://docs.google.com/spreadsheets/d/1l0r63ewI7x9349MtGvBTKu0NEVbhCfiICe90sarYCmM/edit?gid=0#gid=0"
+    },
+    {
+      "title": "Pontuação adicional — Introdução à Verificação",
+      "url": "https://docs.google.com/spreadsheets/d/1dlHkKeKPJbxBHSIBCrl5qY-QNP_nJQqdkUR42koZ708/edit?usp=drivesdk"
     },
     {
       "title": "Portal estudantil UFSM",
