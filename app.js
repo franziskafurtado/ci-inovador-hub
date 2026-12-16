@@ -137,7 +137,7 @@ function study(code) {
   view.innerHTML = '<a class="study-link" href="#disciplinas">← Disciplinas</a>'+title(d.name,d.code+' · '+d.hours+' h · '+d.prof)+
     (code === 'DELCPG033' ? theoryExam() : '') +
     courseResources(d) +
-    section('Tópicos de prova',material.topics,'Ainda não há tópicos de prova registrados para esta disciplina.','Sugerir tópico')+
+    (code === 'DELCPG033' ? '' : section('Tópicos de prova',material.topics,'Ainda não há tópicos de prova registrados para esta disciplina.','Sugerir tópico')) +
     (code === 'DELCPG033' && !material.quizzes.length ? '' : section('Simulados',material.quizzes,'Ainda não há simulados publicados para esta disciplina.','Enviar simulado'));
   if (code === 'DELCPG033') bindTheoryExam();
 }
