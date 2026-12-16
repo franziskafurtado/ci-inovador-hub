@@ -4,7 +4,7 @@ const e=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt
 const norm=x=>String(x).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const date=x=>x?x.slice(0,10).split('-').reverse().join('/'):'A definir';
 const now=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-const links=ls=>ls.length?ls.map(l=>l.url.startsWith("#") ? `<a class="link" href="${e(l.url)}">${e(l.title)}</a>` : `<a class="link" href="${e(l.url)}" target="_blank" rel="noopener noreferrer">${e(l.title)} ↗</a>`).join(''):'<p class="muted">Link ainda não catalogado.</p>';
+const links=ls=>ls.length?ls.map(l=>l.download ? `<a class="link" href="${e(l.url)}" download="${e(l.download)}">${e(l.title)}</a>` : l.url.startsWith("#") ? `<a class="link" href="${e(l.url)}">${e(l.title)}</a>` : `<a class="link" href="${e(l.url)}" target="_blank" rel="noopener noreferrer">${e(l.title)} ↗</a>`).join(''):'<p class="muted">Link ainda não catalogado.</p>';
 const panels=ls=>`<div class="panel">${links(ls)}</div>`;
 const title=(t,s)=>`<h1>${e(t)}</h1><p class="muted">${e(s)}</p>`;
 const assessments=ls=>ls.map(a=>`<div class="item"><div class="date">${a[0].length === 7 ? a[0].split('-').reverse().join('/') : date(a[0])}</div><div><strong>${e(a[1])}</strong><p class="muted">${e(a[2])}</p>${a[3] ? `<small class="warn">${e(a[3])}</small>` : ''}</div></div>`).join('');
@@ -19,8 +19,8 @@ function home(){
 function documentGroups() {
   return {
     'Arquitetura e Organização de Sistemas Digitais': [
-      ['Tópico 2 · MIPS monociclo','02-mips-monociclo.ppsx'],
-      ['Tópico 4 · Melhorando o desempenho através do paralelismo','04-paralelismo.ppsx'],
+      ['Tópico 2- MIPS Monociclo.ppsx','02-mips-monociclo.ppsx'],
+      ['Tópico 4- Melhorando o Desempenho Atraves do Paralelismo.ppsx','04-paralelismo.ppsx'],
       ['06 · MIPS multiciclo — Bloco operativo','06-MIPS_Multiciclo_Bloco_Op.pptx'],
       ['07 · MIPS multiciclo — Bloco de controle','07-MIPS_Multiciclo_Bloco_Ctrl.pptx'],
       ['07 · MIPS multiciclo — Sinais de controle','07-MIPS_Multiciclo_Sinais_de_Controle.pptx'],
@@ -57,7 +57,9 @@ function courseResources(course) {
     const external = file.startsWith('https://');
     const url = external ? file : 'materiais/' + encodeURIComponent(file);
     const type = external ? 'Slides' : file.split('.').pop().toUpperCase();
-    if (!resources.has(url)) resources.set(url, {url, title: label + ' (' + type + ')'});
+    if (resources.has(url)) continue;
+    const download = file.endsWith('.ppsx') ? label : '';
+    resources.set(url, {url, title: download || label + ' (' + type + ')', download});
   }
   return '<h2>Links e materiais</h2>' + panels([...resources.values()]);
 }
@@ -200,7 +202,7 @@ async function courseDocuments() {
       const external = file.startsWith('https://');
       const url = external ? file : 'materiais/' + encodeURIComponent(file);
       const format = external ? 'Slides ↗' : file.split('.').pop().toUpperCase();
-      return `<a class="link" href="${e(url)}" ${external ? 'target="_blank" rel="noopener noreferrer"' : 'download'}><span>${e(label)}</span><small>${e(format)}</small></a>`;
+      return `<a class="link" href="${e(url)}" ${external ? 'target="_blank" rel="noopener noreferrer"' : `download="${e(file.endsWith('.ppsx') ? label : file)}"`}><span>${e(label)}</span><small>${e(format)}</small></a>`;
     });
     return `<article class="card"><h2>${e(subject)}</h2>${items.join('')}</article>`;
   }
