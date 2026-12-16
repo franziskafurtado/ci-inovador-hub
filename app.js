@@ -19,6 +19,8 @@ function home(){
 function documentGroups() {
   return {
     'Arquitetura e Organização de Sistemas Digitais': [
+      ['Tópico 2 · MIPS monociclo','02-mips-monociclo.ppsx'],
+      ['Tópico 4 · Melhorando o desempenho através do paralelismo','04-paralelismo.ppsx'],
       ['06 · MIPS multiciclo — Bloco operativo','06-MIPS_Multiciclo_Bloco_Op.pptx'],
       ['07 · MIPS multiciclo — Bloco de controle','07-MIPS_Multiciclo_Bloco_Ctrl.pptx'],
       ['07 · MIPS multiciclo — Sinais de controle','07-MIPS_Multiciclo_Sinais_de_Controle.pptx'],
@@ -36,6 +38,8 @@ function documentGroups() {
     ],
     'Projeto Físico': [
       ['Aula 11 · Projeto físico','11_projeto-fisico.pdf'],
+      ['Aula 12 · Projeto físico','12_projeto-fisico.pdf'],
+      ['Laboratórios 11 e 12 · Arquivos das práticas','labs11-12-projeto-fisico.zip'],
       ['Laboratório 11 · Arquivos da prática','lab11.zip']
     ]
   };
