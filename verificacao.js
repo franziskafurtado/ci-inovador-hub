@@ -21,7 +21,8 @@ const theoryFiles = {
     atividade02: 'Atividade 02 · Verificação formal (sem gabarito)',
     atividade03: 'Atividade 03 · Testbenches e UVM',
     atividade04: 'Atividade 04 · Assertions',
-    atividade05: 'Atividade 05 · Cobertura'
+    atividade05: 'Atividade 05 · Cobertura',
+    atividade06: 'Atividade 06 · Cobertura funcional (sem gabarito)'
   }
 };
 
