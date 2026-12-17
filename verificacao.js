@@ -16,8 +16,9 @@ const theoryFiles = {
     'exercicios-8p': 'Exercícios resolvidos · 8 páginas',
     'exercicios-6p': 'Exercícios resolvidos · 6 páginas'
   },
-  'Atividades teóricas corrigidas': {
+  'Atividades teóricas': {
     atividade01: 'Atividade 01 · Conceitos e métodos',
+    atividade02: 'Atividade 02 · Verificação formal (sem gabarito)',
     atividade03: 'Atividade 03 · Testbenches e UVM',
     atividade04: 'Atividade 04 · Assertions',
     atividade05: 'Atividade 05 · Cobertura'
