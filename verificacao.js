@@ -9,7 +9,8 @@ const theoryFiles = {
     na05: '05 · Tipos de testbench',
     na06: '06 · Estratégias de testbench',
     na07: '07 · Assertions',
-    na08: '08 · Cobertura'
+    na08: '08 · Cobertura',
+    na09: '09 · Cobertura'
   },
   'Guia e exercícios resolvidos': {
     sva: 'Operadores de assertions em SystemVerilog',
