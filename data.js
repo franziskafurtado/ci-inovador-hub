@@ -2374,24 +2374,27 @@ window.CI_DATA = {
       "Entrega pelo Moodle."
     ],
     [
-      "2026-12-22",
-      "Prova — Verificação",
-      "Joseana"
-    ],
-    [
-      "2026-12-23",
-      "Prova — Projeto Físico",
-      "Leonardo"
-    ],
-    [
-      "2026-12-24",
+      "2027-01-07",
       "Exercício — Lógica Digital",
-      "Lucas"
+      "Lucas",
+      "Data provável, a confirmar."
     ],
     [
       "2027-01-14",
       "Projeto — Verificação",
       "Joseana"
+    ],
+    [
+      "2027-01",
+      "Prova — Verificação",
+      "Joseana",
+      "Reagendada para janeiro. Dia a definir."
+    ],
+    [
+      "2027-01",
+      "Prova — Projeto Físico",
+      "Leonardo",
+      "Reagendada para janeiro. Dia a definir."
     ],
     [
       "2027-01",
