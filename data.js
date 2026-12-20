@@ -2363,11 +2363,6 @@ window.CI_DATA = {
   ],
   "assess": [
     [
-      "2026-12-07",
-      "Prova — ASICs e FPGAs",
-      "Alexandre"
-    ],
-    [
       "2026-12-21",
       "Projeto — ASICs e FPGAs (ULA8)",
       "Alexandre",
