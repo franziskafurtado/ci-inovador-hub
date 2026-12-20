@@ -18,15 +18,6 @@ function home(){
 }
 function documentGroups() {
   return {
-    'Arquitetura e Organização de Sistemas Digitais': [
-      ['Tópico 2- MIPS Monociclo.ppsx','02-mips-monociclo.ppsx'],
-      ['Tópico 4- Melhorando o Desempenho Atraves do Paralelismo.ppsx','04-paralelismo.ppsx'],
-      ['06 · MIPS multiciclo — Bloco operativo','06-MIPS_Multiciclo_Bloco_Op.pptx'],
-      ['07 · MIPS multiciclo — Bloco de controle','07-MIPS_Multiciclo_Bloco_Ctrl.pptx'],
-      ['07 · MIPS multiciclo — Sinais de controle','07-MIPS_Multiciclo_Sinais_de_Controle.pptx'],
-      ['08 · MIPS — Implementação do controle','08-MIPS-Implementacao-Ctrl.pptx'],
-      ['09 · MIPS — Pipeline','09-MIPS-Pipeline.pptx']
-    ],
     'Gestão': [
       ['Propriedade intelectual','https://docs.google.com/presentation/u/0/d/17mcix5qR8jVP46VkNaXda-7f2ZhQEi5f6cHsv6hptKM/mobilepresent'],
       ['Gestão do conhecimento','https://docs.google.com/presentation/d/1_A7n7JDPw0q5LpaT4uqsBdbTkzP3BUkugc9BYqWdo6g/edit?slide=id.p#slide=id.p']
@@ -196,12 +187,17 @@ portalNotice.addEventListener('toggle', () => {
 });
 async function courseDocuments() {
   const repo = 'franziskafurtado/ci-inovador-hub';
-  const groups = documentGroups();
+  const architecture = D.disc.find(d => d.code === 'DELCPG013');
+  const folder = architecture.links.find(link => link.title.startsWith('Material completo'));
+  const groups = {
+    [architecture.name]: [['Material completo', folder.url]],
+    ...documentGroups()
+  };
   function card(subject, entries) {
     const items = entries.map(([label, file]) => {
       const external = file.startsWith('https://');
       const url = external ? file : 'materiais/' + encodeURIComponent(file);
-      const format = external ? 'Slides ↗' : file.split('.').pop().toUpperCase();
+      const format = external ? (file.startsWith('https://drive.google.com/') ? 'Drive ↗' : 'Slides ↗') : file.split('.').pop().toUpperCase();
       return `<a class="link" href="${e(url)}" ${external ? 'target="_blank" rel="noopener noreferrer"' : `download="${e(file.endsWith('.ppsx') ? label : file)}"`}><span>${e(label)}</span><small>${e(format)}</small></a>`;
     });
     return `<article class="card"><h2>${e(subject)}</h2>${items.join('')}</article>`;
