@@ -2207,6 +2207,10 @@ window.CI_DATA = {
       "track": "Digitais",
       "links": [
         {
+          "title": "Material completo — Arquitetura e Organização de Sistemas Digitais",
+          "url": "https://drive.google.com/drive/folders/1fvNZ9PspO7nvgI1dSerQSxZHUNwWXQoV?usp=drive_link"
+        },
+        {
           "title": "Manual MIPS R4400 (PDF)",
           "url": "https://www.inf.pucrs.br/calazans/undergrad/arq1/mips/mips4000/r4400_uman_book_ed2.pdf"
         },
